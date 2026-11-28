@@ -1,0 +1,124 @@
+# NVDA (NVIDIA) fundamentals
+
+## 2026-11-28 (Saturday; data as of Fri Nov 27 close, half-day session)
+
+**Question from the news desk:** is the discount pricing governance and legal risk, or weaker AI demand?
+**Short answer:** the filed numbers show no sign of weaker demand through Jul 26, 2026, and the reported Q3 figures (press release via search, not yet in a 10-Q) point the same way. The discount is about governance, legal risk and earnings quality. Those risks are real and not resolved, so this is a HOLD for now, not a buy.
+
+### Price and setup (Robinhood tools)
+- Last trade $150.62 (Nov 27, 1pm close; official close lookup returned Nov 25's $149.30). Market cap $3.705T, 24.598B shares.
+- 52-week range $124.50 (Nov 20, 2026) to $243.37 (Oct 6, 2026). The stock is down 38% from the high.
+- Daily closes: Oct 30 $204.64. Nov 4 $200.13. Nov 5 $181.60 (-9.3%). Nov 11 $173.73. Nov 12 $166.19 (Huang resignation 8-K). Nov 17 $155.46 (results that evening). Nov 20 $125.53 (-14.0% in one day). Nov 23 $165.05 (+31.5% on the reinstatement). Nov 27 $150.49.
+- Robinhood P/E 16.2, P/B 15.9. Dividend $0.25 a quarter (yield 0.35%), ex-date Dec 2.
+
+### Financials: last 8 quarters (get_financials; $B)
+| FQ (end) | Revenue | Gross margin | Net income | Net margin |
+|---|---|---|---|---|
+| Q3 FY25 (Oct-24) | 35.08 | 74.6% | 19.31 | 55.0% |
+| Q4 FY25 (Jan-25) | 39.33 | 73.0% | 22.09 | 56.2% |
+| Q1 FY26 (Apr-25) | 44.06 | 60.5% | 18.78 | 42.6% |
+| Q2 FY26 (Jul-25) | 46.74 | 72.4% | 26.42 | 56.5% |
+| Q3 FY26 (Oct-25) | 57.01 | 73.4% | 31.91 | 56.0% |
+| Q4 FY26 (Jan-26) | 68.13 | 75.0% | 42.96 | 63.1% |
+| Q1 FY27 (Apr-26) | 81.62 | 74.9% | 58.32 | 71.5% |
+| Q2 FY27 (Jul-26) | 96.22 | 75.0% | 59.69 | 62.0% |
+| Q3 FY27 (Oct-26) | **115.8 (search only)** | n/a | **64.9 (search only)** | n/a |
+
+- Q2 FY27 revenue was +105.9% y/y. Data Center was $89.0B, of which Hyperscale $48.7B and AI Clouds/Industrial/Enterprise $40.3B. China (incl. HK) was $7.9B (10-Q facts).
+- Operating margin: Q2 FY27 66.2% ($63.7B). Q1 FY27 65.6% ($53.5B). FY26 60.4%, FY25 62.4%, FY24 54.1% (10-Q/10-K facts).
+- **Earnings-quality flag:** Q1 FY27 net income ($58.3B) was larger than operating income ($53.5B). Q2 FY27 net income ($59.7B) was close to operating income ($63.7B). Large non-operating gains are inflating net income: equity securities at fair value rose from $12.9B to $42.8B, and non-marketable securities from $22.3B to $51.2B, between Jan 25 and Jul 26, 2026. The 16x P/E therefore partly rests on marks of AI-company stakes.
+- **Q3 FY27 (search, not a filing):** revenue $115.8B (+103% y/y), Data Center $107.6B, Q4 guidance $130B ±3% at 71-72% gross margin, and the FY28 growth outlook raised to about 75%. The Robinhood earnings tool confirms Q3 non-GAAP EPS of $2.68 vs a $2.47 estimate. **No Q3 10-Q has been filed yet** (see red flags).
+
+### 3 fiscal years (10-K 0001045810-26-000021)
+| FY (end Jan) | Revenue | Gross margin | Op income | Net income | OCF | Capex | FCF | Diluted shares |
+|---|---|---|---|---|---|---|---|---|
+| FY24 | 60.92 | 72.7% | 32.97 | 29.76 | 28.09 | 1.07 | 27.02 | 24.94B |
+| FY25 | 130.50 | 75.0% | 81.45 | 72.88 | 64.09 | 3.24 | 60.85 | 24.80B |
+| FY26 | 215.94 | 71.1% | 130.39 | 120.07 | 102.72 | 6.04 | 96.68 | 24.51B |
+
+- H1 FY27 OCF was $74.4B and capex $4.4B, so FCF $70.0B (H1 FY26: $39.7B). TTM FCF through Q2 FY27 is about **$127.0B**, against TTM net income of $192.9B. FCF is running at about 66% of net income.
+- Working capital is absorbing cash. Receivables went from $38.5B to $63.1B (+64%) and inventory from $21.4B to $31.6B (+48%) in six months (Jan 25 to Jul 26, 2026).
+
+### Balance sheet and capital return (10-Q 0001045810-26-000075, as of Jul 26, 2026)
+- Cash $22.4B plus current debt securities $34.1B, so $56.6B liquid.
+- Debt $33.4B ($32.4B long-term, $1.0B current), up from $8.5B in January. On Jun 18, 2026 NVDA issued $25.0B of notes at 4.25-5.625%, maturing 2028-2056 (8-K 0001193125-26-275783). Net cash is about $23B.
+- Equity $229.0B.
+- Buybacks: FY26 $40.1B; H1 FY27 $39.0B. Search reports $28.1B returned in Q3. Shares outstanding fell from 24.477B (Jan 2025) to 24.147B (Jul 2026), about -1.3%, net of stock comp (H1 FY27 SBC $4.0B).
+
+### 8-Ks and insider activity since the last 10-Q
+- **Nov 12 (0001045810-26-000082):** Huang resigned Nov 11 as President, CEO and director. CFO Colette Kress became interim CEO, and Harvey Jones (73, director since 1993) became Chair. Search coverage says the cause was an internal investigation into his personal conduct and his relationship with an alleged Chinese spy, and that the board said it did not intend to reinstate him.
+- **Nov 17 (0001045810-26-000088):** Q3 FY27 results. The commentary was signed by Kress as interim CEO. The exhibits could not be read through the tool.
+- **Nov 23 (0001045810-26-000090):** the board reinstated Huang as President, CEO and director on Nov 22. Kress stays CFO. That is a reversal 11 days after the resignation.
+- **Form 4 (0001696841-26-000016):** GC Tim Teter sold 30,000 shares on Nov 19 at about $146-158, under a 10b5-1 plan adopted May 22, 2026. He still holds about 2.66M shares through a trust plus 268K directly. The sale was pre-planned, but it landed in the week of the SEC-probe headlines.
+- Search only, unconfirmed: WSJ reported an SEC civil probe into whether disclosures misled investors (the SEC has not confirmed it). Moody's cut the outlook to stable (Nov 18). A shareholder lawsuit cites Nvidia's earlier denial about the relationship. NVDA also previously dropped a disclosure of Singapore sales.
+
+### Valuation
+| Metric | NVDA now | Own history (computed from tool prices and filed EPS) | Peers (Robinhood P/E) |
+|---|---|---|---|
+| Trailing P/E | 16.2 (RH); 19.2 on TTM through Q2 FY27 | ~52x at the Jan-24 FY end, ~41x Jan-25, ~39x Jan-26 | AMD 92.3, AVGO 39.9 |
+| P/E on FY27 EPS (Q1-Q3 actual + Q4 est = $9.65) | 15.6x | n/a | |
+| EV / TTM sales (through Q2 FY27) | ~12.2x (EV ~$3.68T) | n/a | |
+| EV / TTM FCF | ~29x | n/a | |
+
+On P/E this is the cheapest NVDA has been in the 5-year window. On EV/FCF it is not cheap, because FCF lags net income, and the net income includes investment gains.
+
+### Earnings history (get_earnings_results + daily bars)
+| Report | EPS actual vs est | Next-day close move |
+|---|---|---|
+| May 20, 2026 (Q1 FY27) | 1.87 vs 1.76 (beat) | -1.8% (223.47 to 219.51) |
+| Aug 26, 2026 (Q2 FY27) | 2.22 vs 2.09 (beat) | +8.7% (209.66 to 227.98) |
+| Nov 17, 2026 (Q3 FY27) | 2.68 vs 2.47 (beat) | -2.9% (155.46 to 150.96), then -14% on Nov 20 |
+
+- NVDA beat in all 7 reported quarters in the tool window, yet the stock fell after the biggest beat. The market is no longer paying for beats.
+- **Next earnings:** Feb 24, 2027 after the close (tentative, not verified). Q4 EPS estimate $2.88.
+
+### Analysts (get_equity_analyst_ratings, updated Nov 23)
+57 Buy, 14 Hold, 2 Sell. Mean target $239.79 (+59%), low $130, high $369. These targets were mostly set before the governance shock. Treat them as context only.
+
+### Scorecard (1-5)
+| Growth | Profitability | Balance sheet | Cash flow | Valuation | **Overall** |
+|---|---|---|---|---|---|
+| 5 | 5 | 4 | 4 | 4 | **4** |
+
+The scores rate the fundamentals only. The verdict below also weighs the unresolved governance and legal risk, which the scores do not capture.
+
+### Bull case
+1. Demand is accelerating. Revenue went $57.0B (Q3 FY26) to $96.2B (Q2 FY27) per filings, then $115.8B (Q3 FY27) and a $130B Q4 guide per search. The FY28 outlook is about +75%.
+2. Cheapest P/E in 5 years: 15.6x FY27 EPS vs 39-52x at the last three fiscal year-ends.
+3. Cash returns are large: $39.0B of buybacks in H1 FY27, plus about $23B net cash after the $25B bond deal.
+
+### Bear case
+1. Governance: the CEO resigned over conduct, the board said it would not reinstate him, and then it did 11 days later. Add a possible SEC disclosure probe (unconfirmed), a shareholder suit, and a GC 10b5-1 sale during the turmoil.
+2. Earnings quality: Q1 FY27 net income of $58.3B was above operating income of $53.5B. Strategic stakes grew from $35.1B to $94.0B (fair-value plus non-marketable) in six months, raising the risk of circular financing to customers. FCF is about 66% of net income.
+3. Working capital: receivables +64% and inventory +48% in six months, against revenue +41% (Q4 FY26 to Q2 FY27). If customers are slower to pay, a quarter of cash stays tied up.
+
+### What the market may be missing (testable)
+**Claim:** the drawdown is a governance and legal discount, not a demand break. The test comes in two steps:
+1. **By Fri Dec 4, 2026** (40 days after the Oct 25 quarter end, the large-accelerated-filer deadline): NVDA files the Q3 FY27 10-Q with no NT 10-Q, no restatement, and no material-weakness or new SEC-investigation language in its risk factors or legal proceedings. NVDA filed its last three 10-Qs on earnings day, so the gap since Nov 17 matters.
+2. **Feb 24, 2027:** Q4 FY27 revenue is at least $126.1B (the low end of the $130B ±3% guide).
+
+If both pass, a stock at about 15x earnings with 100%+ growth is mispriced. If step 1 fails (NT 10-Q, restatement or material weakness), the bear case is right and the discount is not a buying opportunity.
+
+### Red flags
+- **Q3 10-Q not yet filed** 11 days after results, breaking the earnings-day filing pattern (Nov 19, 2025; May 20 and Aug 26, 2026).
+- Debt quadrupled from $8.5B to $33.4B (Jan to Jul 2026), even though NVDA still holds net cash.
+- Net income is boosted by investment marks: equity securities went from $12.9B to $42.8B in six months.
+- Receivables and inventory are growing faster than revenue.
+- Disclosure changes: the Singapore line was dropped (search) and there is an SEC probe report (unconfirmed).
+- The CEO reversal points to board-process risk.
+
+### Verdict: **HOLD**, confidence **medium**
+I would upgrade to BUY-candidate if the Q3 10-Q is filed cleanly by Dec 4 and contains no new legal or controls disclosures. Even then, the desk should size small: daily moves of -14% and +31.5% happened within one week.
+
+### Sources
+- 10-K FY26: accession 0001045810-26-000021 (filed 2026-02-25)
+- 10-Q Q2 FY27: 0001045810-26-000075 (filed 2026-08-26; XBRL facts used, text not readable in the tool)
+- 10-Q Q1 FY27: 0001045810-26-000052
+- 8-K Nov 12, 2026 (CEO resignation): 0001045810-26-000082
+- 8-K Nov 17, 2026 (Q3 FY27 results): 0001045810-26-000088
+- 8-K Nov 23, 2026 (reinstatement): 0001045810-26-000090
+- 8-K Jun 18, 2026 ($25B notes): 0001193125-26-275783
+- Form 4 (Teter, 10b5-1): 0001696841-26-000016
+- Robinhood tools: get_financials, get_equity_fundamentals, get_equity_quotes, get_earnings_results, get_equity_analyst_ratings, get_equity_historicals (daily and monthly)
+- Context only (WebSearch snippets, not filings): Q3 FY27 press release https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx ; https://www.guru3d.com/story/nvidia-q3-fy2027-usd-1158-billion-revenue-data-center-usd-1076-billion-usd-130-billion-q4/ ; https://foxbusiness.com/business-leaders/nvidia-ceo-jensen-huang-resigns-amid-investigation-relationship-alleged-chinese-spy ; https://aiweekly.co/alerts/sec-opens-civil-probe-of-nvidia-disclosures-after-huang-exit ; news briefing options/desk/research/news/2026-11-28.md
+- Data gaps: the Q3 FY27 balance sheet, cash flow and segment data are not available from the tools (no 10-Q yet). I could not read the press-release exhibits.
