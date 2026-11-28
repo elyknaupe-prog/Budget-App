@@ -1,0 +1,5 @@
+{ "approvedOn": "2026-11-28", "approvedBy": "cfo",
+  "note": "Apply in the next regular-hours desk cycle (Mon 2026-11-30) at live SPY bid/ask, before reviewing that day's new proposals. Then delete this file or clear its orders.",
+  "orders": [ { "symbol": "SPY", "side": "buy", "dollars": 900, "confidence": "high", "source": "stock-trader", "approvedBy": "cfo",
+    "thesis": "Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys.",
+    "exitPlan": "No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer." } ] }
