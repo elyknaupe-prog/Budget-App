@@ -29,4 +29,4 @@ Write `options/desk/proposals/YYYY-MM-DD-stocks.json`:
                 "confidence": "low|medium|high" } ],
   "holds": [ { "symbol": "SPY", "note": "why holding" } ] }
 ```
-`side` is buy or sell; use `dollars` for buys and `shares` (or `"all"`) for sells. Return a short summary as your final message.
+`side` is buy, sell, short or cover; use `dollars` for buy/short and `shares` (or `"all"`) for sell/cover. Shorts need a thesis, an exit plan and a catalyst; remember a short can lose more than 100%. Return a short summary as your final message.

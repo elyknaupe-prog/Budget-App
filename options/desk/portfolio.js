@@ -10,7 +10,10 @@
 //   "quotes": { "SPY": { "bid": 700.1, "ask": 700.2, "last": 700.15 }, "MSFT": {...} },
 //   "orders": [ { "symbol": "MSFT", "side": "buy", "dollars": 150, "thesis": "...", "exitPlan": "...",
 //                 "confidence": "medium", "approvedBy": "cfo", "source": "stock-trader" },
-//               { "symbol": "MSFT", "side": "sell", "shares": "all", "reason": "..." } ],
+//               { "symbol": "MSFT", "side": "sell", "shares": "all", "reason": "..." },
+//               { "symbol": "XYZ", "side": "short", "dollars": 100, "thesis": "...", "exitPlan": "..." },
+//               { "symbol": "XYZ", "side": "cover", "shares": "all", "reason": "..." } ],
+// Shorts: proceeds stay in cash as collateral; cash must stay >= 1.5x the short market value (Reg-T style).
 //   "note": "optional" }
 import fs from 'node:fs';
 import path from 'node:path';
@@ -22,10 +25,11 @@ const REPORT = path.join(DIR, 'portfolio', 'PORTFOLIO.md');
 
 export const LIMITS = {
   startCash: 1000,
-  maxPositionPct: 0.20,         // single stocks
+  maxPositionPct: 0.20,         // single stocks, long OR short (CFO's own risk choice; owner removed other caps)
   indexEtfs: ['SPY', 'VOO', 'IVV', 'QQQ', 'VTI'], // allowed up to 100%
   bannedPatterns: ['SQQQ', 'TQQQ', 'SPXU', 'UPRO', 'SOXL', 'SOXS', 'UVXY', 'SVXY'], // leveraged / inverse
-  maxPositions: 10,
+  maxPositions: Infinity,       // owner: as many positions as the desk wants
+  shortCollateral: 1.5,         // cash >= 1.5 x short market value
   minTrade: 25,
 };
 
@@ -37,6 +41,12 @@ export function createLedger(spyPrice, date) {
   return { startDate: date, startCash: LIMITS.startCash, cash: LIMITS.startCash, positions: {}, trades: [], days: [],
     benchmark: { symbol: 'SPY', shares: LIMITS.startCash / spyPrice, startPrice: spyPrice } };
 }
+
+export function shortValue(ledger, quotes) {
+  return Object.entries(ledger.positions).filter(([, p]) => p.shares < 0)
+    .reduce((a, [s, p]) => a + -p.shares * (quotes[s] ? px(quotes[s]) : p.lastPrice ?? p.avgCost), 0);
+}
+const collateralOk = (ledger, quotes) => ledger.cash + 1e-9 >= LIMITS.shortCollateral * shortValue(ledger, quotes);
 
 export function equity(ledger, quotes) {
   return ledger.cash + Object.entries(ledger.positions).reduce((a, [s, p]) => a + p.shares * (quotes[s] ? px(quotes[s]) : p.lastPrice ?? p.avgCost), 0);
@@ -55,7 +65,9 @@ export function applyOrders(ledger, { date, quotes, orders = [] }) {
       const dollars = Number(o.dollars);
       if (!(dollars >= LIMITS.minTrade)) { reject(`below $${LIMITS.minTrade} minimum`); continue; }
       if (!o.thesis || !o.exitPlan) { reject('buy needs thesis and exitPlan'); continue; }
-      if (dollars > ledger.cash + 1e-9) { reject(`not enough cash ($${r2(ledger.cash)})`); continue; }
+      if (ledger.positions[sym]?.shares < 0) { reject('position is short: use cover'); continue; }
+      const spendable = ledger.cash - LIMITS.shortCollateral * shortValue(ledger, quotes);
+      if (dollars > spendable + 1e-9) { reject(`not enough free cash ($${r2(Math.max(0, spendable))} after short collateral)`); continue; }
       const isNew = !ledger.positions[sym];
       if (isNew && Object.keys(ledger.positions).length >= LIMITS.maxPositions) { reject(`max ${LIMITS.maxPositions} positions`); continue; }
       const eq = equity(ledger, quotes);
@@ -70,9 +82,48 @@ export function applyOrders(ledger, { date, quotes, orders = [] }) {
       ledger.cash = r6(ledger.cash - dollars);
       const t = { date, symbol: sym, side: 'buy', shares: r6(shares), price: fill, dollars: r2(dollars), thesis: o.thesis, exitPlan: o.exitPlan, confidence: o.confidence, source: o.source, approvedBy: o.approvedBy };
       ledger.trades.push(t); filled.push(t);
+    } else if (o.side === 'short') {
+      const fill = q.bid ?? px(q);
+      const dollars = Number(o.dollars);
+      if (!(dollars >= LIMITS.minTrade)) { reject(`below $${LIMITS.minTrade} minimum`); continue; }
+      if (!o.thesis || !o.exitPlan) { reject('short needs thesis and exitPlan'); continue; }
+      if (ledger.positions[sym]?.shares > 0) { reject('position is long: sell it first'); continue; }
+      {
+        const eq = equity(ledger, quotes);
+        const after = (-(ledger.positions[sym]?.shares ?? 0) * px(q) + dollars) / eq;
+        if (after > LIMITS.maxPositionPct + 1e-9) { reject(`short would be ${(after * 100).toFixed(1)}% of equity (max ${LIMITS.maxPositionPct * 100}%)`); continue; }
+      }
+      const shares = dollars / fill;
+      const p = ledger.positions[sym] ?? { shares: 0, avgCost: 0, openedAt: date };
+      const total = -p.shares + shares;
+      p.avgCost = (p.avgCost * -p.shares + dollars) / total;
+      p.shares = r6(p.shares - shares);
+      p.thesis = o.thesis; p.exitPlan = o.exitPlan; p.confidence = o.confidence ?? p.confidence; p.side = 'short';
+      ledger.positions[sym] = p;
+      ledger.cash = r6(ledger.cash + dollars);
+      if (!collateralOk(ledger, quotes)) { // undo
+        ledger.cash = r6(ledger.cash - dollars); p.shares = r6(p.shares + shares);
+        if (p.shares === 0) delete ledger.positions[sym];
+        reject(`not enough cash to hold ${LIMITS.shortCollateral}x collateral`); continue;
+      }
+      const t = { date, symbol: sym, side: 'short', shares: r6(shares), price: fill, dollars: r2(dollars), thesis: o.thesis, exitPlan: o.exitPlan, confidence: o.confidence, source: o.source, approvedBy: o.approvedBy };
+      ledger.trades.push(t); filled.push(t);
+    } else if (o.side === 'cover') {
+      const p = ledger.positions[sym];
+      if (!p || p.shares >= 0) { reject('no short position to cover'); continue; }
+      const shares = o.shares === 'all' ? -p.shares : Math.min(Number(o.shares), -p.shares);
+      if (!(shares > 0)) { reject('bad share count'); continue; }
+      const fill = q.ask ?? px(q);
+      const cost = shares * fill;
+      const pnl = (p.avgCost - fill) * shares;
+      p.shares = r6(p.shares + shares);
+      ledger.cash = r6(ledger.cash - cost);
+      if (Math.abs(p.shares) <= 1e-6) delete ledger.positions[sym];
+      const t = { date, symbol: sym, side: 'cover', shares: r6(shares), price: fill, dollars: r2(cost), realized: r2(pnl), reason: o.reason, source: o.source, approvedBy: o.approvedBy };
+      ledger.trades.push(t); filled.push(t);
     } else if (o.side === 'sell') {
       const p = ledger.positions[sym];
-      if (!p) { reject('not held (no shorting)'); continue; }
+      if (!p || p.shares <= 0) { reject('not held long (to short, use side "short")'); continue; }
       const shares = o.shares === 'all' ? p.shares : Math.min(Number(o.shares), p.shares);
       if (!(shares > 0)) { reject('bad share count'); continue; }
       const fill = q.bid ?? px(q);
@@ -83,7 +134,7 @@ export function applyOrders(ledger, { date, quotes, orders = [] }) {
       if (p.shares <= 1e-6) delete ledger.positions[sym];
       const t = { date, symbol: sym, side: 'sell', shares: r6(shares), price: fill, dollars: r2(proceeds), realized: r2(pnl), reason: o.reason, source: o.source, approvedBy: o.approvedBy };
       ledger.trades.push(t); filled.push(t);
-    } else reject('side must be buy or sell');
+    } else reject('side must be buy, sell, short or cover');
   }
   return { filled, rejected };
 }
@@ -104,14 +155,14 @@ function maxDD(xs) { let pk = -Infinity, dd = 0; for (const x of xs) { pk = Math
 export function report(l) {
   const last = l.days.at(-1) ?? { date: l.startDate, equity: l.startCash, benchmark: l.startCash, cash: l.cash };
   const pct = (x) => `${((x / l.startCash - 1) * 100).toFixed(2)}%`;
-  const realized = l.trades.filter((t) => t.side === 'sell').reduce((a, t) => a + t.realized, 0);
+  const realized = l.trades.filter((t) => t.realized != null).reduce((a, t) => a + t.realized, 0);
   return [
     '# Desk paper stock portfolio ($1,000 start, no real orders)', '',
     `**As of ${last.date}:** equity **$${last.equity.toFixed(2)}** (${pct(last.equity)}) vs SPY **$${last.benchmark.toFixed(2)}** (${pct(last.benchmark)}). Cash $${last.cash.toFixed(2)}. Realized P&L $${realized.toFixed(2)}.`,
     `Max drawdown: desk ${(maxDD(l.days.map((d) => d.equity)) * 100).toFixed(1)}% / SPY ${(maxDD(l.days.map((d) => d.benchmark)) * 100).toFixed(1)}%.`, '',
     '## Holdings', '', '| Symbol | Shares | Avg cost | Last | Value | P&L | Weight | Confidence | Thesis | Exit plan |', '|---|---|---|---|---|---|---|---|---|---|',
     ...Object.entries(l.positions).map(([s, p]) => { const lp = p.lastPrice ?? p.avgCost, v = p.shares * lp;
-      return `| ${s} | ${p.shares.toFixed(4)} | $${p.avgCost.toFixed(2)} | $${lp.toFixed(2)} | $${v.toFixed(2)} | $${((lp - p.avgCost) * p.shares).toFixed(2)} | ${((v / last.equity) * 100).toFixed(1)}% | ${p.confidence ?? ''} | ${p.thesis} | ${p.exitPlan} |`; }), '',
+      return `| ${s}${p.shares < 0 ? ' (SHORT)' : ''} | ${p.shares.toFixed(4)} | $${p.avgCost.toFixed(2)} | $${lp.toFixed(2)} | $${v.toFixed(2)} | $${((lp - p.avgCost) * p.shares).toFixed(2)} | ${((v / last.equity) * 100).toFixed(1)}% | ${p.confidence ?? ''} | ${p.thesis} | ${p.exitPlan} |`; }), '',
     '## Trades', '', '| Date | Side | Symbol | Shares | Price | $ | Realized | Why |', '|---|---|---|---|---|---|---|---|',
     ...[...l.trades].reverse().map((t) => `| ${t.date} | ${t.side} | ${t.symbol} | ${t.shares} | $${t.price} | $${t.dollars} | ${t.realized != null ? '$' + t.realized : ''} | ${t.thesis ?? t.reason ?? ''} |`), '',
     '## Daily', '', '| Date | Equity | SPY | Positions | Note |', '|---|---|---|---|---|',

@@ -16,6 +16,10 @@ PAPER TRADING ONLY. Never call any place_*, cancel_*, review_*_order or exercise
    Also add `recentCloses`: the last ~25 QQQ daily closes, oldest first (get_equity_historicals, symbols ["QQQ"],
    interval "day", start_time ~40 days ago) for the IV/RV reading.
    Add a one-line `note` with your read of the market (overnight news, QQQ change, VIX).
+5b. DISCRETIONARY EARLY CLOSE (owner granted, 2026-11-28): default is still hold to expiry (backtests: early exits lost money).
+   Close early only with a specific reason, e.g. >= ~80% of the credit captured with weeks of risk left, or news that breaks
+   the trade. To close, add to snapshot.json: "close": [{ "id": "<position id or shortId>", "reason": "..." }].
+   Every discretionary close is tagged and reviewed monthly against what holding would have done.
 6. `node trader.js run snapshot.json` (do not commit snapshot.json). It logs position Greeks, cushion status
    (OK / WATCH / DANGER), IV/RV, and on new entries a model-vs-real price check.
    WATCH/DANGER are information only: v2 rules have no stop. Mention them in the summary.

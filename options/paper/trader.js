@@ -120,7 +120,9 @@ export function run(journal, snap) {
       if (!q[p.shortId] || !q[p.longId]) { actions.push(`WARN no quotes for ${p.id}, kept open`); continue; }
       debit = closeCost(p, q);
       const pnl = p.credit - debit;
-      if (left === 0 && snap.spot >= p.shortStrike * (1 + RULES.expiryCushion)) { debit = 0; reason = 'expired-worthless'; }
+      const disc = (snap.close ?? []).find((c) => c.id === p.id || c.id === p.shortId);
+      if (disc) reason = `discretionary: ${disc.reason ?? 'no reason given'}`;
+      else if (left === 0 && snap.spot >= p.shortStrike * (1 + RULES.expiryCushion)) { debit = 0; reason = 'expired-worthless'; }
       else if (left === 0) reason = 'expiry-day-close';
       else if (RULES.takeProfitPct != null && pnl >= p.credit * RULES.takeProfitPct) reason = 'take-profit';
       else if (RULES.stopLossMultiple != null && -pnl >= p.credit * RULES.stopLossMultiple) reason = 'stop-loss';

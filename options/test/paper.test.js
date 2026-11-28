@@ -93,3 +93,13 @@ test('weekly scorecard groups days by Monday-start week and measures week-over-w
   assert.equal(w[0].opened, 1);
   assert.ok(Math.abs(w[1].change - (w[1].equity - w[0].equity)) < 0.01);
 });
+
+test('discretionary early close (owner allowed): closes at market and is tagged with the reason', () => {
+  const j = open();
+  const id = j.open[0].id;
+  run(j, { date: '2026-12-02', spot: 670, vix: 20, close: [{ id, reason: '85% of credit captured, 44 days of risk left' }],
+    quotes: { ...q('s', 600, 2.0, 2.05, -0.06), ...q('l', 595, 1.85, 1.9, -0.05) } });
+  assert.equal(j.closed.length, 1);
+  assert.match(j.closed[0].reason, /^discretionary: 85%/);
+  assert.ok(j.closed[0].pnl > 80);
+});

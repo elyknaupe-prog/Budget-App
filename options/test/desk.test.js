@@ -52,3 +52,30 @@ test('mark-to-market tracks equity vs SPY benchmark', () => {
   assert.ok(Math.abs(row.equity - (500 + (500 / 700.1) * 770)) < 0.01);
   assert.equal(equity(l, Q) > 0, true);
 });
+
+test('no position-count limit: 12 small positions all fill', () => {
+  const l = createLedger(700, '2026-11-30');
+  const quotes = { SPY: Q.SPY };
+  const orders = [];
+  for (let i = 0; i < 12; i++) { quotes['S' + i] = { bid: 10, ask: 10, last: 10 }; orders.push(buy('S' + i, 50)); }
+  assert.equal(applyOrders(l, { date: '2026-11-30', quotes, orders }).filled.length, 12);
+});
+
+test('short then cover: profit when price falls, collateral rule enforced, 20% cap applies', () => {
+  const l = createLedger(700, '2026-11-30');
+  const sh = (sym, dollars) => ({ symbol: sym, side: 'short', dollars, thesis: 't', exitPlan: 'x' });
+  let r = applyOrders(l, { date: '2026-11-30', quotes: Q, orders: [sh('NVDA', 300)] });
+  assert.match(r.rejected[0].reason, /max 20%/);
+  r = applyOrders(l, { date: '2026-11-30', quotes: Q, orders: [sh('NVDA', 150)] });
+  assert.equal(r.filled.length, 1);
+  assert.ok(l.positions.NVDA.shares < 0);
+  assert.equal(l.cash, 1150);
+  // free cash for buys = 1150 - 1.5*150 = 925
+  r = applyOrders(l, { date: '2026-11-30', quotes: Q, orders: [buy('SPY', 950)] });
+  assert.match(r.rejected[0].reason, /free cash/);
+  const down = { ...Q, NVDA: { bid: 134.9, ask: 135, last: 135 } };
+  assert.ok(Math.abs(equity(l, down) - (1000 + (150 / 149.9) * (149.9 - 135))) < 0.05);
+  r = applyOrders(l, { date: '2026-12-02', quotes: down, orders: [{ symbol: 'NVDA', side: 'cover', shares: 'all', reason: 'target' }] });
+  assert.ok(r.filled[0].realized > 14 && r.filled[0].realized < 15);
+  assert.equal(l.positions.NVDA, undefined);
+});
