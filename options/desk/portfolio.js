@@ -20,8 +20,9 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
-const LEDGER = path.join(DIR, 'portfolio', 'ledger.json');
-const REPORT = path.join(DIR, 'portfolio', 'PORTFOLIO.md');
+// DESK_LEDGER=<path> runs against a separate (e.g. dry-run) ledger; PORTFOLIO.md is written next to it.
+const LEDGER = process.env.DESK_LEDGER ? path.resolve(process.env.DESK_LEDGER) : path.join(DIR, 'portfolio', 'ledger.json');
+const REPORT = path.join(path.dirname(LEDGER), process.env.DESK_LEDGER ? 'PORTFOLIO-dryrun.md' : 'PORTFOLIO.md');
 
 export const LIMITS = {
   startCash: 1000,
@@ -31,6 +32,7 @@ export const LIMITS = {
   maxPositions: Infinity,       // owner: as many positions as the desk wants
   shortCollateral: 1.5,         // cash >= 1.5 x short market value
   minTrade: 25,
+  maxSpreadPct: 0.005,          // refuse fills when bid/ask is wider than 0.5% (after-hours / illiquid quotes)
 };
 
 const r2 = (x) => Math.round(x * 100) / 100;
@@ -58,8 +60,12 @@ export function applyOrders(ledger, { date, quotes, orders = [] }) {
     const sym = (o.symbol || '').toUpperCase();
     const q = quotes[sym];
     const reject = (reason) => rejected.push({ ...o, symbol: sym, reason });
-    if (!q) { reject('no quote'); continue; }
     if (LIMITS.bannedPatterns.includes(sym)) { reject('leveraged/inverse ETFs are banned'); continue; }
+    if (!q) { reject('no quote'); continue; }
+    if (q.bid != null && q.ask != null) {
+      const mid = (q.bid + q.ask) / 2, spread = (q.ask - q.bid) / mid;
+      if (spread > LIMITS.maxSpreadPct) { reject(`bid/ask spread ${(spread * 100).toFixed(2)}% > ${LIMITS.maxSpreadPct * 100}% (market closed or illiquid; trade during regular hours)`); continue; }
+    }
     if (o.side === 'buy') {
       const fill = q.ask ?? px(q);
       const dollars = Number(o.dollars);

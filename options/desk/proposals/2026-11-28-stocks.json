@@ -1,0 +1,12 @@
+{ "date": "2026-11-28", "author": "cfo (acting for stock-trader: subagent could not be spawned)",
+  "orders": [
+    { "symbol": "SPY", "side": "buy", "dollars": 900,
+      "thesis": "Default holding. No fundamentals file is rated BUY-candidate (none could be produced this run), so no single-name buys are allowed; idle money goes to SPY per RULES.md. Matches the benchmark, so the desk starts flat to SPY minus the spread.",
+      "exitPlan": "Trim SPY to fund any single name that gets a BUY-candidate fundamentals file and a current catalyst; otherwise hold. No price stop on the benchmark itself.",
+      "confidence": "high" }
+  ],
+  "holds": [ { "symbol": "CASH", "note": "$100 (10%) cash buffer per RULES.md" } ],
+  "rejectedIdeas": [
+    { "symbol": "NVDA", "note": "Selloff driver and possible rebound/short candidate, but no fundamentals file: no trade." },
+    { "symbol": "AMZN", "note": "+4% Friday; chasing a move with no research file: no trade." }
+  ] }

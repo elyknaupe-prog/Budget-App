@@ -79,3 +79,10 @@ test('short then cover: profit when price falls, collateral rule enforced, 20% c
   assert.ok(r.filled[0].realized > 14 && r.filled[0].realized < 15);
   assert.equal(l.positions.NVDA, undefined);
 });
+
+test('refuses fills on wide after-hours quotes and checks the leveraged-ETF ban before quotes', () => {
+  const l = createLedger(700, '2026-11-30');
+  const r = applyOrders(l, { date: '2026-11-28', quotes: { SPY: Q.SPY, MSFT: { bid: 492.71, ask: 502.28, last: 497 } }, orders: [buy('MSFT', 100), buy('SQQQ', 100)] });
+  assert.match(r.rejected[0].reason, /spread/);
+  assert.match(r.rejected[1].reason, /banned/);
+});

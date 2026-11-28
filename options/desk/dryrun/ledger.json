@@ -1,0 +1,47 @@
+{
+  "startDate": "2026-11-28",
+  "startCash": 1000,
+  "cash": 100,
+  "positions": {
+    "SPY": {
+      "shares": 1.235025,
+      "avgCost": 728.73,
+      "openedAt": "2026-11-28",
+      "thesis": "Default holding: no single name has a BUY-candidate fundamentals file; idle money goes to SPY (RULES.md).",
+      "exitPlan": "Trim to fund single names that earn a BUY-candidate file plus catalyst; otherwise hold.",
+      "confidence": "high",
+      "lastPrice": 728.73
+    }
+  },
+  "trades": [
+    {
+      "date": "2026-11-28",
+      "symbol": "SPY",
+      "side": "buy",
+      "shares": 1.235025,
+      "price": 728.73,
+      "dollars": 900,
+      "thesis": "Default holding: no single name has a BUY-candidate fundamentals file; idle money goes to SPY (RULES.md).",
+      "exitPlan": "Trim to fund single names that earn a BUY-candidate file plus catalyst; otherwise hold.",
+      "confidence": "high",
+      "source": "cfo-acting-stock-trader",
+      "approvedBy": "cfo"
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-11-28",
+      "time": "2026-11-27T18:00:00Z",
+      "equity": 1000,
+      "cash": 100,
+      "benchmark": 1000,
+      "positions": 1,
+      "note": "DRY RUN Sat 11/28 at Fri close. Subagents unavailable; SPY-only start."
+    }
+  ],
+  "benchmark": {
+    "symbol": "SPY",
+    "shares": 1.3722503533544659,
+    "startPrice": 728.73
+  }
+}

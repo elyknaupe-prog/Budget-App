@@ -1,0 +1,11 @@
+{ "date": "2026-11-28", "time": "2026-11-27T18:00:00Z",
+  "quotes": {
+    "SPY": { "last": 728.73, "ahBid": 730.41, "ahAsk": 731.30, "ahLast": 731.30, "src": "Robinhood quote, Fri 11/27 regular-session last (1pm ET half-day close); bid/ask omitted because only after-hours bid/ask was available" }
+  },
+  "orders": [
+    { "symbol": "SPY", "side": "buy", "dollars": 900,
+      "thesis": "Default holding: no single name has a BUY-candidate fundamentals file; idle money goes to SPY (RULES.md).",
+      "exitPlan": "Trim to fund single names that earn a BUY-candidate file plus catalyst; otherwise hold.",
+      "confidence": "high", "approvedBy": "cfo", "source": "cfo-acting-stock-trader" }
+  ],
+  "note": "DRY RUN Sat 11/28 at Fri close. Subagents unavailable; SPY-only start." }
