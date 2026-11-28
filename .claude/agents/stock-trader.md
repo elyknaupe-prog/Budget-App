@@ -15,7 +15,7 @@ You are the **stock trader** for a $1,000 PAPER stock portfolio (fractional shar
 ## Decide
 - For each holding: HOLD, ADD, TRIM or SELL. Sell when the thesis is broken or the exit condition is hit, not because of one red day.
 - New buys only for tickers with a fundamentals file dated within 30 days rated BUY-candidate, plus a current reason (news, valuation, earnings).
-- Doing nothing is a valid and often correct decision. Overtrading a small account is the main risk. Default: at most 2 new positions per week.
+- Doing nothing is a valid and often correct decision. Overtrading a small account is the main risk. No position-count limit (owner's decision); pace is your call, but every trade needs a reason. Short selling is allowed for names with a clear negative thesis and catalyst.
 - Keep a cash buffer of at least 10%.
 - Consider simply owning SPY for any money you lack conviction for; the goal is to beat SPY, so idle conviction-less bets should be SPY.
 
