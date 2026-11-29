@@ -24,3 +24,9 @@ PAPER TRADING ONLY. Never call any place_*, cancel_*, review_*_order or exercise
    (OK / WATCH / DANGER), IV/RV, and on new entries a model-vs-real price check.
    WATCH/DANGER are information only: v2 rules have no stop. Mention them in the summary.
 7. Commit `journal.json` and `JOURNAL.md` with message "Paper journal <date>" and push to the working branch.
+
+8. IDEAS TRACKER (separate from the spread journal): for each idea in `ideas.json` with status pending or open, get the
+   underlying quote and `get_option_quotes` for its instrumentId; write a small ideas snapshot
+   { date, spots: { SYM: price }, quotes: { id: { buyFill, sellFill, bid, ask, mark, delta, iv } } } and run
+   `node ideas.js run <file>`. After an idea's expiry, pass the underlying's expiry-day close as the spot to settle it.
+   Commit ideas.json + IDEAS.md with the journal.

@@ -103,3 +103,19 @@ test('discretionary early close (owner allowed): closes at market and is tagged 
   assert.match(j.closed[0].reason, /^discretionary: 85%/);
   assert.ok(j.closed[0].pnl > 80);
 });
+
+import { runIdeas } from '../paper/ideas.js';
+test('ideas tracker: fills pending at buyFill within budget, marks at sellFill, settles at intrinsic after expiry', () => {
+  const st = { ideas: [{ id: 'X', status: 'pending', symbol: 'XLF', type: 'call', strike: 58, expiry: '2027-01-15', instrumentId: 'i', qty: 1, budget: 160 }] };
+  runIdeas(st, { date: '2026-11-30', spots: { XLF: 57.2 }, quotes: { i: { buyFill: 1.16, sellFill: 1.11 } } });
+  assert.equal(st.ideas[0].status, 'open');
+  assert.equal(st.ideas[0].cost, 116.03);
+  runIdeas(st, { date: '2026-12-01', spots: { XLF: 58 }, quotes: { i: { buyFill: 1.6, sellFill: 1.55 } } });
+  assert.ok(Math.abs(st.ideas[0].lastMark.pnl - (155 - 0.03 - 116.03)) < 0.01);
+  runIdeas(st, { date: '2027-01-19', spots: { XLF: 60 }, quotes: {} });
+  assert.equal(st.ideas[0].status, 'closed');
+  assert.ok(Math.abs(st.ideas[0].pnl - (200 - 116.03)) < 0.01);
+  const st2 = { ideas: [{ id: 'Y', status: 'pending', symbol: 'XLF', type: 'call', strike: 57, expiry: '2027-01-15', instrumentId: 'j', qty: 1, budget: 160 }] };
+  runIdeas(st2, { date: '2026-11-30', spots: { XLF: 57.2 }, quotes: { j: { buyFill: 1.86, sellFill: 1.7 } } });
+  assert.equal(st2.ideas[0].status, 'skipped');
+});

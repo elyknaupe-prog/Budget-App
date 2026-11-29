@@ -1,0 +1,18 @@
+{
+  "ideas": [
+    {
+      "id": "XLF 2027-01-15 58C",
+      "status": "pending",
+      "symbol": "XLF",
+      "type": "call",
+      "strike": 58,
+      "expiry": "2027-01-15",
+      "instrumentId": "86193cc3-1eab-4ae4-957f-725d4ea60022",
+      "qty": 1,
+      "budget": 160,
+      "addedOn": "2026-11-29",
+      "thesis": "XLF options cheap (IV ~16.6% vs ~24% 20d realized); bank earnings mid-Jan before expiry; Fed hike Dec 9 may help bank margins. Failed backtest gate (only profitable if XLF options stay cheap); tracked to learn.",
+      "plan": "Buy 1 at Monday 10:07 ET high-fill-rate ask (~$1.16, ~$116). Hold to expiry; mark daily; settle at intrinsic after Jan 15."
+    }
+  ]
+}
