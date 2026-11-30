@@ -46,22 +46,22 @@
       "vixAtEntry": 27.16,
       "breakeven": 598.99,
       "lastMark": {
-        "date": "2026-11-27",
-        "debit": 1.04,
-        "pnl": -3.06,
+        "date": "2026-11-30",
+        "debit": 0.6,
+        "pnl": 41.24,
         "greeks": {
-          "delta": 2.11,
-          "gamma": -0.0356,
-          "theta": 0.99,
-          "vega": -2.59
+          "delta": 1.58,
+          "gamma": -0.027,
+          "theta": 1.36,
+          "vega": -2.72
         },
         "cushion": {
-          "pct": 6.43,
-          "sd": 0.57,
-          "expectedMove": 67.17,
+          "pct": 9.18,
+          "sd": 0.88,
+          "expectedMove": 62.76,
           "status": "WATCH"
         },
-        "dte": 27
+        "dte": 24
       },
       "modelCheck": {
         "modelCredit": 1.05,
@@ -120,6 +120,23 @@
         "NO NEW TRADE: one spread at a time: a position is already open"
       ],
       "note": "Post-Thanksgiving half day (1pm close). QQQ recovered Wed from 615 to close 633.93 and is 638.58 now; VIX 32 -> 27. Spread back near entry value."
+    },
+    {
+      "date": "2026-11-30",
+      "time": "2026-11-30T15:10:47Z",
+      "spot": 655.06,
+      "vix": 23.24,
+      "rv20": 46.85,
+      "ivRv": 0.8,
+      "equity": 1040.94,
+      "benchmark": 1029.56,
+      "open": 1,
+      "riskUsed": 398.96,
+      "actions": [
+        "WATCH: QQQ 2026-12-24 600/595P QQQ 9.18% above short strike (0.88 expected moves); no stop by rule, holding",
+        "NO NEW TRADE: one spread at a time: a position is already open"
+      ],
+      "note": "QQQ +0.6% early, extending last week's rebound; VIX down to 23. Spread ~41% of credit captured with 24 days left; holding by rule (no thesis break, not enough captured for a discretionary close)."
     }
   ]
 }
