@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-30",
+  "time": "2026-11-30T15:38:28Z",
+  "quotes": {
+    "SPY": {
+      "bid": 731.32,
+      "ask": 731.37,
+      "last": 731.31
+    }
+  },
+  "orders": [
+    {
+      "symbol": "SPY",
+      "side": "buy",
+      "dollars": 900,
+      "confidence": "high",
+      "source": "stock-trader",
+      "approvedBy": "cfo",
+      "thesis": "Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys.",
+      "exitPlan": "No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer."
+    }
+  ],
+  "note": "Day 1: filled CFO-approved SPY $900 from 2026-11-28 review"
+}
