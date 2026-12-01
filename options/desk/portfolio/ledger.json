@@ -10,7 +10,7 @@
       "thesis": "Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys.",
       "exitPlan": "No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer.",
       "confidence": "high",
-      "lastPrice": 731.1
+      "lastPrice": 737.22
     }
   },
   "trades": [
@@ -37,6 +37,15 @@
       "benchmark": 999.71,
       "positions": 1,
       "note": "Day 1: SPY $900 filled at open of cycle; no new trades (all single names HOLD)."
+    },
+    {
+      "date": "2026-12-01",
+      "time": "2026-12-01T15:41:03Z",
+      "equity": 1007.2,
+      "cash": 100,
+      "benchmark": 1008.08,
+      "positions": 1,
+      "note": "No trades: no new research due (CRM test Wed after close; NVDA testimony/10-Q pending)."
     }
   ],
   "benchmark": {
