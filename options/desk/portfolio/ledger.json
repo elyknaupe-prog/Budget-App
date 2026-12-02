@@ -10,7 +10,7 @@
       "thesis": "Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys.",
       "exitPlan": "No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer.",
       "confidence": "high",
-      "lastPrice": 737.22
+      "lastPrice": 737.47
     }
   },
   "trades": [
@@ -46,6 +46,15 @@
       "benchmark": 1008.08,
       "positions": 1,
       "note": "No trades: no new research due (CRM test Wed after close; NVDA testimony/10-Q pending)."
+    },
+    {
+      "date": "2026-12-02",
+      "time": "2026-12-02T15:40:03Z",
+      "equity": 1007.51,
+      "cash": 100,
+      "benchmark": 1008.42,
+      "positions": 1,
+      "note": "No trades. NVDA buy plan suspended after reported House testimony (chips diverted to China). CRM test tomorrow."
     }
   ],
   "benchmark": {

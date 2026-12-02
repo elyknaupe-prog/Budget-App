@@ -1,13 +1,13 @@
 # Desk paper stock portfolio ($1,000 start, no real orders)
 
-**As of 2026-12-01:** equity **$1007.20** (0.72%) vs SPY **$1008.08** (0.81%). Cash $100.00. Realized P&L $0.00.
+**As of 2026-12-02:** equity **$1007.51** (0.75%) vs SPY **$1008.42** (0.84%). Cash $100.00. Realized P&L $0.00.
 Max drawdown: desk 0.0% / SPY 0.0%.
 
 ## Holdings
 
 | Symbol | Shares | Avg cost | Last | Value | P&L | Weight | Confidence | Thesis | Exit plan |
 |---|---|---|---|---|---|---|---|---|---|
-| SPY | 1.2306 | $731.37 | $737.22 | $907.20 | $7.20 | 90.1% | high | Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys. | No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer. |
+| SPY | 1.2306 | $731.37 | $737.47 | $907.51 | $7.51 | 90.1% | high | Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys. | No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer. |
 
 ## Trades
 
@@ -19,5 +19,6 @@ Max drawdown: desk 0.0% / SPY 0.0%.
 
 | Date | Equity | SPY | Positions | Note |
 |---|---|---|---|---|
+| 2026-12-02 | $1007.51 | $1008.42 | 1 | No trades. NVDA buy plan suspended after reported House testimony (chips diverted to China). CRM test tomorrow. |
 | 2026-12-01 | $1007.2 | $1008.08 | 1 | No trades: no new research due (CRM test Wed after close; NVDA testimony/10-Q pending). |
 | 2026-11-30 | $999.67 | $999.71 | 1 | Day 1: SPY $900 filled at open of cycle; no new trades (all single names HOLD). |
