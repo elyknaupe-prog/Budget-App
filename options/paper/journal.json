@@ -46,22 +46,22 @@
       "vixAtEntry": 27.16,
       "breakeven": 598.99,
       "lastMark": {
-        "date": "2026-12-01",
-        "debit": 0.37,
-        "pnl": 63.64,
+        "date": "2026-12-02",
+        "debit": 0.3,
+        "pnl": 71.04,
         "greeks": {
-          "delta": 1.21,
-          "gamma": -0.0371,
-          "theta": 1.27,
-          "vega": -2.54
+          "delta": 1.08,
+          "gamma": -0.0329,
+          "theta": 1.31,
+          "vega": -2.42
         },
         "cushion": {
-          "pct": 10.48,
-          "sd": 1.09,
-          "expectedMove": 57.49,
+          "pct": 11.06,
+          "sd": 1.2,
+          "expectedMove": 55.49,
           "status": "OK"
         },
-        "dte": 23
+        "dte": 22
       },
       "modelCheck": {
         "modelCredit": 1.05,
@@ -153,6 +153,22 @@
         "NO NEW TRADE: one spread at a time: a position is already open"
       ],
       "note": "QQQ +0.7% to 662.88, VIX 20.3 (lowest since entry). Spread ~63% of credit captured, 23 days left; below the ~80% discretionary-close bar, holding. Fed Dec 9 + AVGO same day remain the main risks."
+    },
+    {
+      "date": "2026-12-02",
+      "time": "2026-12-02T15:09:40Z",
+      "spot": 666.34,
+      "vix": 19.02,
+      "rv20": 47.12,
+      "ivRv": 0.72,
+      "equity": 1070.94,
+      "benchmark": 1047.29,
+      "open": 1,
+      "riskUsed": 398.96,
+      "actions": [
+        "NO NEW TRADE: one spread at a time: a position is already open"
+      ],
+      "note": "QQQ -0.5% to 666.34 after closing 670.01 Tue; VIX 19. Spread ~70% of credit captured, 22 days left: remaining ~$30 upside vs ~$370 risk, approaching the ~80% discretionary-close bar but not there; holding. CRM reports after the close."
     }
   ]
 }
