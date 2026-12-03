@@ -125,3 +125,101 @@ CRM becomes a BUY-candidate if the Dec 2 test passes.
 - Robinhood tools: get_financials, get_equity_fundamentals (CRM, NOW, ORCL, ADBE), get_equity_quotes, get_earnings_results, get_equity_analyst_ratings, get_equity_historicals
 - Context only (WebSearch snippets): https://www.salesforce.com/news/press-releases/2026/08/26/fy27-q2-earnings/ ; https://www.alpha-sense.com/earnings/crm/ ; https://www.nasdaq.com/articles/salesforce-q2-earnings-call-highlights ; https://www.trefis.com/stock/crm/articles/626280/what-moved-salesforce-stock/2026-11-18 ; https://www.tikr.com/blog/salesforce-sinks-9-as-software-slides-before-anthropic-ipo-investor-warns-ai-companies-seek-to-destroy-salesforce-entirely ; https://www.businessinsider.jp/article/2611-news-salesforce-sells-off-before-anthropics-ipo/
 - Data gaps: Q3 FY26 and Q4 FY26 standalone operating income, marketable securities, and 8-K and risk-factor text were not available. cRPO and guidance figures come from search, not filings.
+
+---
+
+## 2026-12-03 post-earnings (Thursday; Q3 FY27 reported Wed Dec 2 after the close; price as of 10:38 ET)
+
+**Short answer:** Q3 itself was strong: revenue $11.63B and cRPO +15% cc. The forward numbers were not. Q4 revenue guidance implies a **cut of about $95M at the midpoint** compared with what the August guide implied, and Q4 cRPO is guided to **about 10% cc, down from 15%**. **The desk test FAILS on item 4.** The stock is down about 10%. **Verdict: AVOID, medium confidence.** Not a BUY-candidate, so the $150 SPY-to-CRM switch should not run.
+
+### Desk test (from reports/2026-11-30.md): ALL four must pass
+| # | Test | Reported | Source | Result |
+|---|---|---|---|---|
+| 1 | cRPO growth >= 13% cc | $33.6B, +14% nominal, **+15% cc**, about 1 point above the ~14% guide | WebSearch (press release / BusinessWire snippets) | **PASS** |
+| 2 | Q3 revenue >= $11.42B | **$11.630B** (+13.4% y/y vs $10.26B) | get_financials | **PASS** |
+| 3 | FY27 revenue guide >= $46.1B | **$46.25-46.40B** (was $46.1-46.4B; midpoint +$75M nominal, +$175M cc; about $100M FX headwind) | WebSearch (company IR / verdict.co.uk / mugglehead) | **PASS** |
+| 4 | Implied Q4 not cut | Old implied Q4 = FY $46.1-46.4B minus H1 $22.478B minus Q3 guide $11.42-11.50B = **$12.20-12.42B (midpoint $12.31B)**. New Q4 guide **$12.14-12.29B (midpoint $12.215B)**, +8-10% y/y (9-10% cc), below the $12.34B FactSet consensus (search). New FY minus actual Q1-Q3 ($33.108B) = $12.14-12.29B, which matches the guide. | computed from get_financials + search guidance | **FAIL** (about -$95M at the midpoint nominal; roughly flat in cc because about $100M is FX) |
+
+**Overall: FAIL.** The full-year "raise" is less than the Q3 beat: Q3 came in $170M above the guide midpoint, but FY was raised only $75M. Q4 cRPO guidance of about 9% nominal / 10% cc (search; Citi note via moomoo) is a 5-point deceleration from Q3. Per search, management blamed the lap of Informatica, early renewals pulled into Q3, and consumption products that do not show up in cRPO. That explanation can be tested in Q4, but on Dec 3 it is still unproven.
+
+### Price reaction (get_equity_quotes, 10:38 ET)
+- CRM **$173.64 vs a $192.37 Dec 2 close: -9.7%**. Search reported about -11% to -14% after hours and -8.9% premarket.
+- Same time: SPY $735.25 (-0.5%), IGV $101.93 (**+1.5%**), NOW $85.70 (-4.8%). The software ETF is up, so **this drop is specific to CRM**, not sector fear like Nov 17.
+- CRM is back below the Nov 20 low ($180.62) and about 19% above the 52-week low ($146.32, Jun 22).
+
+### Q3 FY27 numbers (10-Q 0001108524-26-000260 XBRL facts + get_financials)
+| Metric | Q3 FY27 | Q3 FY26 | Change |
+|---|---|---|---|
+| Revenue | $11.630B | $10.26B | +13.4% (organic about +9% *estimated*, assuming Informatica is about $0.46B as in Q2; not disclosed in the tool) |
+| Gross margin | 77.8% ($9.049B) | 78.0% | -0.2pt y/y, but **+1.1pt q/q** (76.7% in Q2) |
+| Operating income (GAAP) | $2.657B (**22.8%**) | $2.188B (21.3%) | +21% |
+| Net income | $2.034B (17.5%) | $2.09B | includes a **$482M investment gain** (vs $263M) |
+| EPS (earnings tool) | $4.14 vs $3.24 est | | "beat", but the estimate looks non-GAAP, so not like-for-like (same caveat as Q2) |
+| Operating cash flow | **$1.634B** | $2.316B | **-29%** |
+| Capex | $0.168B | $0.139B | |
+| FCF | **$1.466B** | $2.177B | **-33%** |
+| Diluted shares | 823M | 952M | -13.6% |
+| Buyback in quarter | $0.002B | $3.801B | effectively paused after the $25B ASR |
+
+- **9-month FCF:** $9.120B (OCF $9.604B minus capex $0.484B) vs $9.079B, **+0.5%**. **TTM FCF is now about $14.44B**, below my $15.2B Nov 28 estimate. FY27 FCF growth guidance was 4-5% (Aug, search), so Q4 has to carry it. I could not see the reason for the Q3 OCF drop: interest on the new debt, taxes, or collections timing. **Data gap.**
+- **Balance sheet (Oct 31):** long-term debt **$39.295B** (flat q/q; includes a $5.995B 2026 term loan) vs $14.439B in January. Cash $6.624B. **Net debt about $32.7B, about 2.3x TTM FCF.**
+- **RPO** $65.3B (+10% y/y per search). It was $66.3B in July, so it fell q/q, and it is below $72.4B in January (Q4 is seasonally high).
+- 9M investment gains total **$3.653B** (vs $0.206B), which still inflates GAAP EPS.
+- **Insiders:** 11 Form 4s were filed Nov 23 (accessions 0001108524-26-000235 to -000255). Their content is not readable in the tool, so I cannot say whether they were open-market sales or vesting withholdings. **Data gap.**
+
+### Valuation at $173.64 (computed; ~823M shares)
+- Market cap about **$142.9B**. EV about **$175.6B** (excludes any marketable securities, which are not available).
+- Market cap / TTM FCF about **9.9x**. EV / TTM FCF about **12.2x**. EV / TTM sales about **3.9x** (TTM revenue $45.31B).
+- TTM GAAP net income $9.61B gives a P/E of about 14.9x, but that includes about $3.65B+ of investment gains. Excluding gains (after an assumed ~21% tax) it is about 21x (estimate).
+- It is cheaper than on Nov 28 (about 11x FCF / 12.8x EV/FCF), but TTM FCF is now flat-to-down, so the cheapness is partly earned.
+
+### Analysts (get_equity_analyst_ratings, updated Dec 3 10:00Z)
+44 Buy / 15 Hold / 1 Sell (counts not yet changed). **Mean target $265.53** (was $284.16), **high $350** (was $400), **low $174** (was $195). The stock is now trading at the lowest target. Targets are being cut; ratings may follow.
+
+### Earnings history (updated)
+| Report | EPS act vs est | Next-day move |
+|---|---|---|
+| May 27, 2026 | 3.88 vs 2.96 | -0.8% |
+| Aug 26, 2026 | 5.90 vs 3.09 (gain-inflated) | +22.6% |
+| **Dec 2, 2026** | **4.14 vs 3.24** (incl. $482M gain) | **-9.7% intraday Dec 3** |
+| Next: **Feb 24, 2027 (pm, tentative)** | est $3.31 | |
+
+### Scorecard (1-5), revised
+| Growth | Profitability | Balance sheet | Cash flow | Valuation | **Overall** |
+|---|---|---|---|---|---|
+| 2 (13% headline, about 9% organic est., Q4 guide 8-10%, cRPO to ~10% cc) | 4 (GAAP op margin 22.8%, up 1.5pt) | 2 (net debt about $32.7B) | 3 (was 4: Q3 FCF -33%, 9M +0.5%) | 4 (about 10x FCF) | **3** |
+
+### Bull case
+1. Q3 execution was real: revenue $11.63B was **$210M above the top of the guide**, GAAP operating margin rose to 22.8% from 21.3%, and gross margin recovered to 77.8%.
+2. The price is about 9.9x market cap to TTM FCF ($14.44B), with diluted shares down 13.6% y/y. Any re-acceleration would come from a very low base.
+3. In cc the full year was raised $175M (search). Excluding about $100M of FX, Q4 is not cut in cc. If renewals were pulled into Q3 (management's explanation), Q4 cRPO is understated.
+
+### Bear case
+1. Forward growth is decelerating: Q4 revenue +8-10% and cRPO about 9% nominal / ~10% cc, vs +15% cc in Q3. After Informatica laps, organic is about high single digits.
+2. Cash flow is weakening: **Q3 FCF $1.47B, -33% y/y**. 9M FCF is +0.5% while net debt is about $32.7B after the debt-funded $25B ASR.
+3. This is the 2nd of the last 3 prints where a "beat" was sold (Feb -9.1% month, Dec -9.7%). The drop is CRM-specific (IGV +1.5%), so the market is rejecting the guide, not the sector.
+
+### What the market may be missing (testable)
+**Claim:** the Q4 cRPO step-down to about 10% cc is timing (early renewals pulled into Q3 plus consumption revenue), not demand. **Test on Feb 24, 2027 (Q4 FY27 print):** Q4 cRPO >= 10% cc, Q4 revenue >= $12.21B (guide midpoint), and FY28 revenue guide implying >= 9% organic growth with cRPO guide back at >= 11% cc. If those hold, the ~10x FCF multiple is too low. If Q4 cRPO prints <= 9% cc, the deceleration is structural.
+
+### Red flags
+- **Implied Q4 cut** hidden inside a nominal "FY raise".
+- **Q3 OCF -29% / FCF -33% y/y**, cause unknown.
+- Net debt about $32.7B. Buyback paused ($2M in Q3), so the share-count tailwind fades from here.
+- GAAP EPS still inflated by investment gains ($482M in Q3, $3.65B over 9M).
+- RPO fell q/q ($66.3B to $65.3B).
+- 11 insider Form 4s on Nov 23 that I could not read. Press-release, guidance and risk-factor text not readable in the tool (the sec.gov fetch is blocked in this session).
+
+### Verdict: **AVOID** (was HOLD), confidence **medium**
+- **The desk test FAILED (item 4), and the pre-committed rule was "guide cut -> AVOID".** Do **not** execute the conditional $150 SPY-to-CRM buy.
+- **Why medium and not high:** the FY guide was technically raised, Q3 beat cleanly, and the valuation is low. The failure is a forward-guide problem, which can be timing.
+- **No exit plan needed** (no position). **Re-entry conditions** (any one is enough to re-rate, not to buy automatically): (a) the Feb 24, 2027 test above passes; or (b) price holds above $165 for 2+ weeks while IGV is flat or up, with no further target cuts below $174, plus a readable 10-Q showing the Q3 OCF drop was timing (taxes/collections), not interest.
+- Do not average down into a CRM-specific, guidance-driven drop. Post-earnings drift after guide cuts has historically continued for this name (Feb 2026 month -9.1%).
+
+### Sources
+- 10-Q Q3 FY27: accession **0001108524-26-000260** (filed 2026-12-02; XBRL facts: OperatingIncomeLoss, OCF, capex, LongTermDebt, cash, diluted shares, RPO, GainLossOnInvestments, repurchases)
+- 8-K Q3 results: **0001108524-26-000258** (filed 2026-12-02; content not readable in the tool; exhibit URL https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm could not be fetched, host blocked)
+- Form 4s filed 2026-11-23: 0001108524-26-000235, -237, -239, -241, -243, -245, -247, -249, -251, -253, -255 (not readable)
+- Robinhood tools (Dec 3): get_financials, get_earnings_results, get_equity_quotes (CRM, SPY, NOW, IGV at 15:38Z), get_equity_analyst_ratings, get_sec_filing_index, get_sec_filing_facts
+- WebSearch (search-sourced: cRPO, guidance, after-hours move): https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/ ; https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx ; https://www.businesswire.com/news/home/20261202602810/en/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results ; https://www.verdict.co.uk/salesforce-raises-fiscal-2027-revenue-guidance/ ; https://www.moomoo.com/news/post/1006503263/citi-weak-q4-revenue-and-crpo-guidance-offset-robust-q3 ; https://mugglehead.com/salesforce-third-quarter-fiscal-2027-results-guidance/ ; https://www.gurufocus.com/news/9237876/salesforce-crm-shares-fall-despite-q3-beat-on-softer-q4-guidance ; https://longbridge.com/en/news/307550310 ; https://finance.biggo.com/news/fed38d22-f5b9-42db-86b0-d5cab70754db
+- Data gaps: Informatica's Q3 contribution (organic growth is estimated), the reason for the Q3 OCF drop, Agentforce ARR for Q3, non-GAAP EPS, Form 4 content, Contentful/Fin closing status, and risk-factor changes.
