@@ -46,22 +46,22 @@
       "vixAtEntry": 27.16,
       "breakeven": 598.99,
       "lastMark": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "debit": 0.3,
-        "pnl": 71.04,
+        "pnl": 71.34,
         "greeks": {
-          "delta": 1.08,
-          "gamma": -0.0329,
-          "theta": 1.31,
-          "vega": -2.42
+          "delta": 1.04,
+          "gamma": -0.0338,
+          "theta": 1.35,
+          "vega": -2.3
         },
         "cushion": {
-          "pct": 11.06,
-          "sd": 1.2,
-          "expectedMove": 55.49,
+          "pct": 11.33,
+          "sd": 1.21,
+          "expectedMove": 56.24,
           "status": "OK"
         },
-        "dte": 22
+        "dte": 21
       },
       "modelCheck": {
         "modelCredit": 1.05,
@@ -169,6 +169,22 @@
         "NO NEW TRADE: one spread at a time: a position is already open"
       ],
       "note": "QQQ -0.5% to 666.34 after closing 670.01 Tue; VIX 19. Spread ~70% of credit captured, 22 days left: remaining ~$30 upside vs ~$370 risk, approaching the ~80% discretionary-close bar but not there; holding. CRM reports after the close."
+    },
+    {
+      "date": "2026-12-03",
+      "time": "2026-12-03T15:09:40Z",
+      "spot": 668,
+      "vix": 19.5,
+      "rv20": 47.01,
+      "ivRv": 0.75,
+      "equity": 1070.94,
+      "benchmark": 1049.9,
+      "open": 1,
+      "riskUsed": 398.96,
+      "actions": [
+        "NO NEW TRADE: one spread at a time: a position is already open"
+      ],
+      "note": "QQQ +0.3% to 668.00; VIX 19.5. Huang Senate Banking hearing today. Spread ~71% of credit captured, 21 days left; below ~80% discretionary bar, holding. XLF -1.4%."
     }
   ]
 }
