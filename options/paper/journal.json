@@ -46,22 +46,22 @@
       "vixAtEntry": 27.16,
       "breakeven": 598.99,
       "lastMark": {
-        "date": "2026-12-03",
-        "debit": 0.3,
-        "pnl": 71.34,
+        "date": "2026-12-04",
+        "debit": 0.53,
+        "pnl": 47.64,
         "greeks": {
-          "delta": 1.04,
-          "gamma": -0.0338,
-          "theta": 1.35,
-          "vega": -2.3
+          "delta": 1.55,
+          "gamma": -0.0406,
+          "theta": 1.64,
+          "vega": -2.64
         },
         "cushion": {
-          "pct": 11.33,
-          "sd": 1.21,
-          "expectedMove": 56.24,
-          "status": "OK"
+          "pct": 9.17,
+          "sd": 0.96,
+          "expectedMove": 57.11,
+          "status": "WATCH"
         },
-        "dte": 21
+        "dte": 20
       },
       "modelCheck": {
         "modelCredit": 1.05,
@@ -185,6 +185,23 @@
         "NO NEW TRADE: one spread at a time: a position is already open"
       ],
       "note": "QQQ +0.3% to 668.00; VIX 19.5. Huang Senate Banking hearing today. Spread ~71% of credit captured, 21 days left; below ~80% discretionary bar, holding. XLF -1.4%."
+    },
+    {
+      "date": "2026-12-04",
+      "time": "2026-12-04T15:10:16Z",
+      "spot": 654.99,
+      "vix": 21.44,
+      "rv20": 41.66,
+      "ivRv": 0.89,
+      "equity": 1047.94,
+      "benchmark": 1029.45,
+      "open": 1,
+      "riskUsed": 398.96,
+      "actions": [
+        "WATCH: QQQ 2026-12-24 600/595P QQQ 9.17% above short strike (0.96 expected moves); no stop by rule, holding",
+        "NO NEW TRADE: one spread at a time: a position is already open"
+      ],
+      "note": "Payrolls day: QQQ -2.6% to 654.99 from 672.16 close, VIX 21.4. Spread gave back profit (~47% captured vs ~71% Thu); still ~9% above 600 with 20 days left. Holding by rule (no stop; no thesis break)."
     }
   ]
 }
