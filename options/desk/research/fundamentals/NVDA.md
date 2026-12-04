@@ -122,3 +122,117 @@ I would upgrade to BUY-candidate if the Q3 10-Q is filed cleanly by Dec 4 and co
 - Robinhood tools: get_financials, get_equity_fundamentals, get_equity_quotes, get_earnings_results, get_equity_analyst_ratings, get_equity_historicals (daily and monthly)
 - Context only (WebSearch snippets, not filings): Q3 FY27 press release https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx ; https://www.guru3d.com/story/nvidia-q3-fy2027-usd-1158-billion-revenue-data-center-usd-1076-billion-usd-130-billion-q4/ ; https://foxbusiness.com/business-leaders/nvidia-ceo-jensen-huang-resigns-amid-investigation-relationship-alleged-chinese-spy ; https://aiweekly.co/alerts/sec-opens-civil-probe-of-nvidia-disclosures-after-huang-exit ; news briefing options/desk/research/news/2026-11-28.md
 - Data gaps: the Q3 FY27 balance sheet, cash flow and segment data are not available from the tools (no 10-Q yet). I could not read the press-release exhibits.
+
+## 2026-12-04 (Friday, market open; data as of ~10:38 ET)
+
+**Question from the CFO:** did NVIDIA file the Q3 FY27 10-Q (due today), and does it change the rating?
+**Short answer:** **No 10-Q yet.** As of the ~10:38 ET check, neither a 10-Q nor an NT 10-Q appears in the SEC index. The filing window stays open until 5:30pm ET, so the Nov 28 test is **not yet failed, and not passed either**. None of the items the desk asked to check (restatement, material weakness, SEC/DOJ/export-control language, legal contingencies, the Southeast Asia shipment pause, Q3 balance sheet and cash flow) can be verified from a filing today. One filed fact I missed on Nov 28 now matters: **$108.5B of guarantees, $105B of them to SB Energy**. Rating moves from HOLD (medium) to **HOLD, low confidence, leaning AVOID**, with hard triggers below.
+
+### Filing check (get_sec_filing_index, since 2026-11-01 and 2026-11-15 with form filter)
+| Form | Filed | What it is |
+|---|---|---|
+| 10-Q / NT 10-Q / 10-Q/A | **none** | Q3 FY27 (quarter ended Oct 25) still unfiled at ~10:38 ET on the deadline day |
+| Form 3 (0001197649-26-000015) | Dec 2 | Huang's initial ownership statement as reinstated President/CEO and director (event date Nov 22). Filed on day 10, so on time |
+| 8-K (0001045810-26-000090) | Nov 23 | Reinstatement (already covered) |
+| 8-K (0001045810-26-000088) | Nov 17 | Q3 results (already covered) |
+
+- **No new 8-K since Nov 23.** The Q4 guide of $130B ±3% at 71-72% GM (Nov 17 release, search-sourced) has **not been withdrawn or updated in any filing**. It still stands formally, but nothing new reaffirms it.
+- **Huang Form 3, Table I:** he holds 811.2M shares in total. That is 69.75M direct, plus 467.69M by trust, 31.42M and 109.04M in irrevocable trusts, 2 x 6.63M and 4 x 30.0M in LLCs. This is about **3.3%** of the 24.598B shares outstanding, about **$111B** at $137.37. Insider alignment is very high, and so is key-person concentration. The form reports no sales.
+- **get_financials** still ends at Q2 FY27 (Jul 26, 2026). There is no Q3 balance sheet, cash flow or share count in any tool. **The data gap from Nov 28 is still open.**
+
+### New from the existing Q2 10-Q facts (0001045810-26-000075), missed on Nov 28
+- **Guarantees (maximum gross exposure):** **$108.5B** at Jul 26, 2026. That is **$105.0B of SB Energy Corp. financial guarantees signed in August 2026** (a subsequent event) plus $3.5B of land, power and shell guarantees for AI clouds. This is about 3.2x the $33.4B of on-balance-sheet debt, and it is roughly equal to FY26 FCF of $96.7B.
+- **Commitments at Jul 26, 2026:**
+  - Supply and capacity: **$279B, up from $119B** at Apr 26, 2026 (+134% in one quarter).
+  - Total future purchase and other commitments: $366B.
+  - AI-cloud partnership: $36B.
+  - Cloud-service agreements: $29B.
+  - Equity-investment commitments: $25B.
+  - Data-center leases not yet commenced: $25B, plus $20B for third parties.
+  - Capex obligations: $8B.
+  - "Future additional commitments": $56B.
+- **Why this matters:** news snippets (Yahoo via the desk news file, **unverified**) say the delayed 10-Q's contingencies section includes "up to $118B" of guarantee exposure. That fits the filed $108.5B growing by about $10B in Q3. If so, NVDA is underwriting a growing share of its customers' build-out, which is the circular-financing risk flagged on Nov 28, now in hard numbers.
+
+### Price and setup (get_equity_quotes, ~10:38 ET)
+| | Last | Prev close (Dec 3) | Move |
+|---|---|---|---|
+| NVDA | 137.37 | 150.57 | **-8.8%** |
+| SMH | 440.51 | 469.17 | -6.1% |
+| AMD | 447.47 | 490.43 | -8.8% |
+| AVGO | 314.49 | 344.08 | -8.6% |
+
+- The whole semiconductor group is selling off. NVDA is about 2.7 points worse than SMH and in line with AMD and AVGO, so most of today's move is sector-wide. The desk news file (options/desk/research/news/2026-12-04.md) gives two reasons, both context only and unverified. First, a report that OpenAI's revenue stalled at about a $50B pace. Second, **a Semafor report (anonymous sources) that NVDA is expected to delay the 10-Q**. If NVDA files a 12b-25, the deadline moves about 5 days, to around Dec 9, the same day as the Fed and AVGO. The same file says Kress reaffirmed ~75% next-year growth, but the date of that comment is unclear.
+- NVDA is now 10% above the Nov 20 low of $124.50 and 44% below the $243.37 high.
+- Market cap is about $3.38T (24.598B shares x $137.37). EV is about $3.36T (net cash about $23B at Jul 26).
+
+### Valuation update (same inputs as Nov 28, new price)
+| Metric | Nov 27 | Dec 4 intraday |
+|---|---|---|
+| P/E on FY27 EPS ($9.65 = Q1-Q3 actual + Q4 est) | 15.6x | **14.2x** |
+| EV / TTM sales through Q2 FY27 ($302.98B) | ~12.2x | **~11.1x** |
+| EV / TTM FCF (~$127.0B) | ~29x | **~26.4x** |
+
+These multiples are cheaper still. They do not include the $108.5B guarantee book or the $279B in supply commitments.
+
+### Analysts (get_equity_analyst_ratings)
+57 Buy, 14 Hold, 2 Sell. Mean target $239.63, low $130, high $369. **Last updated Nov 23**, so the data reflects neither the House or Senate testimony nor the DOJ subpoena. The mean target is 74% above the price, which shows how stale it is, not how much upside there is.
+
+### Context only (WebSearch / desk news file, not filings)
+- Dec 3 Senate Banking hearing: Huang acknowledged some chips ended up in China and denied knowing which buyers diverted them. Sen. Warren said he "repeatedly lied". US officials are probing Megaspeed, which reportedly booked **$13.3B** of export-controlled NVDA hardware.
+- The DOJ subpoenaed NVDA **as a witness, not a target**. Warren and Wyden have requested NVDA's tax filings. The House transcript has not been released.
+- Kress reportedly said the 10-Q was held "for extra review of risk disclosures" (Yahoo). FourWeekMBA cites the CFO commentary in the Nov 17 8-K: the 10-Q comes "in the coming weeks", after 9 consecutive same-day filings.
+- Southeast Asia shipment pause: **no filing or tool data found**. Its status is unverified.
+
+### Scorecard (1-5)
+| Growth | Profitability | Balance sheet | Cash flow | Valuation | **Overall** |
+|---|---|---|---|---|---|
+| 5 | 5 | **3** (was 4) | **3** (was 4) | 4 | **3.5** (was 4) |
+
+- The balance-sheet score is cut for the $108.5B of guarantees and the $279B in supply commitments. Off-balance-sheet exposure is about 3x the reported debt.
+- The cash-flow score is cut because there are still no Q3 cash-flow data, and the working-capital build plus customer financing are absorbing cash.
+
+### Bull case
+1. The demand numbers are intact. Revenue went from $57.0B in Q3 FY26 to $96.2B in Q2 FY27 (filed), and Q3 was $115.8B (search). The $130B Q4 guide has not been withdrawn in any filing since Nov 17.
+2. Price: 14.2x FY27 EPS and about 11x EV/sales, the cheapest of the 5-year window, after a 44% drawdown.
+3. The DOJ treats NVDA as a witness, not a target (reported). Huang holds 811M shares (about $111B), so his incentives align with shareholders'.
+
+### Bear case
+1. **The 10-Q is unfiled on deadline day.** This is the first miss after 9 same-day filings, and the CFO cited risk disclosures as the reason. An NT 10-Q would signal that legal or controls language is still being negotiated.
+2. **Off-balance-sheet exposure:** $108.5B of guarantees ($105B to one counterparty, SB Energy) and $279B of supply commitments (up from $119B in one quarter). If AI capex slows, these turn into losses and cash calls, and this is exactly the scenario a sector selloff like today's (-6.1% SMH) would price.
+3. **Legal and political risk has escalated since Nov 28.** The CEO has admitted, in testimony, that chips reached China. There is a reported $13.3B Megaspeed exposure, DOJ subpoenas, a senator's "lied" accusation, a reported SEC disclosure probe and a shareholder suit. China (incl. HK) was $7.9B of Q2 revenue, and export-control penalties or license curbs are possible.
+
+### What the market may be missing (testable)
+**Claim (revised):** the market is pricing headline legal risk. It may be **under-pricing the $108.5B guarantee and $279B commitment book**, which sits outside the P/E.
+- **Test 1 (today, Dec 4, 5:30pm ET; at the latest Dec 11):** the 10-Q is filed with no restatement, no material weakness, and guarantees no higher than about $120B. If it shows guarantees above $120B or new contingent-loss accruals, the "cheap P/E" thesis weakens even with clean controls.
+- **Test 2 (Feb 24, 2027):** Q4 revenue is at least $126.1B and Q4 OCF is at least 60% of net income.
+
+### Red flags
+- The 10-Q has not been filed on the deadline day, and an NT 10-Q is possible. **If NVDA files an NT 10-Q (due by Mon Dec 7), go to AVOID immediately. Do not wait until Dec 11.**
+- Guarantees total $108.5B against $33.4B of debt, and supply commitments are up 134% quarter on quarter.
+- The CEO has admitted to diversion, and DOJ and Senate scrutiny is building.
+- The Q3 balance sheet, cash flow and share count have been missing for 17 days.
+- Net income is still flattered by investment marks (see Nov 28).
+
+### Verdict: **HOLD, confidence low (leaning AVOID)**. The NVDA buy plan stays **suspended**.
+- **AVOID** if any of these happens:
+  - an NT 10-Q is filed;
+  - no 10-Q by Dec 11 (the desk rule);
+  - the 10-Q shows a restatement, a material weakness, a new SEC or DOJ investigation or Wells language, or a contingent-loss accrual tied to export controls.
+- **Re-test for BUY-candidate** only if the 10-Q is clean on all of these:
+  - controls effective;
+  - legal proceedings limited to disclosed and reported matters, with no accrual;
+  - guarantees at or below about $120B;
+  - OCF/NI for Q3 at or above 60%;
+  - Q4 guide not withdrawn.
+  Even then, use a small size: the stock moved -14%, +31.5% and -8.8% on single days within two weeks.
+- No short is proposed. The fundamentals are still strong, and the binary filing outcome cuts both ways.
+
+### Sources
+- get_sec_filing_index (NVDA, since 2026-11-01; form filter 10-Q/NT 10-Q/10-Q/A/8-K since 2026-11-15), checked about 10:40 ET on Dec 4
+- Form 3, Huang: accession 0001197649-26-000015 (filed 2026-12-02), sections "Reporting Person" and "Table I"
+- 10-Q Q2 FY27: 0001045810-26-000075 (facts used: GuaranteeObligationsMaximumExposure, ScheduleOfGuaranteeObligationsTextBlock, OtherCommitment)
+- 8-Ks 0001045810-26-000088 (Nov 17) and 0001045810-26-000090 (Nov 23); FY26 10-K 0001045810-26-000021
+- Robinhood: get_equity_quotes (NVDA, SMH, AMD, AVGO), get_equity_analyst_ratings, get_financials
+- Context only (WebSearch, not filings): https://fourweekmba.com/ai-nvidia-holds-its-10-q-after-9-same-day-filings-due-dec-4/ ; https://www.hudson-labs.com/research/nvidia-q2-2027-earnings ; desk news file options/desk/research/news/2026-12-03.md (Yahoo 10-Q delay piece https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-delayed-cfo-141317187.html ; CNBC, ABC, Quartz hearing and subpoena coverage)
+- Desk news file options/desk/research/news/2026-12-04.md (Semafor delay report, OpenAI revenue report; context only)
+- Data gaps: no Q3 FY27 10-Q, so there are no Q3 balance sheet, cash flow, risk-factor, legal-proceedings or controls data. I found no filing on the Southeast Asia shipment pause. Analyst data are stale (last updated Nov 23).

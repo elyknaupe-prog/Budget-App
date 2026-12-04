@@ -1,13 +1,13 @@
 # Desk paper stock portfolio ($1,000 start, no real orders)
 
-**As of 2026-12-03:** equity **$1005.57** (0.56%) vs SPY **$1006.28** (0.63%). Cash $100.00. Realized P&L $0.00.
-Max drawdown: desk 0.2% / SPY 0.2%.
+**As of 2026-12-04:** equity **$999.14** (-0.09%) vs SPY **$999.12** (-0.09%). Cash $100.00. Realized P&L $0.00.
+Max drawdown: desk 0.8% / SPY 0.9%.
 
 ## Holdings
 
 | Symbol | Shares | Avg cost | Last | Value | P&L | Weight | Confidence | Thesis | Exit plan |
 |---|---|---|---|---|---|---|---|---|---|
-| SPY | 1.2306 | $731.37 | $735.90 | $905.57 | $5.57 | 90.1% | high | Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys. | No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer. |
+| SPY | 1.2306 | $731.37 | $730.67 | $899.14 | $-0.86 | 90.0% | high | Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys. | No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer. |
 
 ## Trades
 
@@ -19,6 +19,7 @@ Max drawdown: desk 0.2% / SPY 0.2%.
 
 | Date | Equity | SPY | Positions | Note |
 |---|---|---|---|---|
+| 2026-12-04 | $999.14 | $999.12 | 1 | No trades. Payrolls -6k; AI-spend scare (OpenAI revenue report) hit chips. NVDA 10-Q not filed (HOLD, low conf., leaning AVOID). |
 | 2026-12-03 | $1005.57 | $1006.28 | 1 | No trades. CRM failed its post-earnings test (implied Q4 cut) -> AVOID; planned $150 buy cancelled. |
 | 2026-12-02 | $1007.51 | $1008.42 | 1 | No trades. NVDA buy plan suspended after reported House testimony (chips diverted to China). CRM test tomorrow. |
 | 2026-12-01 | $1007.2 | $1008.08 | 1 | No trades: no new research due (CRM test Wed after close; NVDA testimony/10-Q pending). |
