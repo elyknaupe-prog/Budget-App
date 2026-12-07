@@ -236,3 +236,40 @@ These multiples are cheaper still. They do not include the $108.5B guarantee boo
 - Context only (WebSearch, not filings): https://fourweekmba.com/ai-nvidia-holds-its-10-q-after-9-same-day-filings-due-dec-4/ ; https://www.hudson-labs.com/research/nvidia-q2-2027-earnings ; desk news file options/desk/research/news/2026-12-03.md (Yahoo 10-Q delay piece https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-delayed-cfo-141317187.html ; CNBC, ABC, Quartz hearing and subpoena coverage)
 - Desk news file options/desk/research/news/2026-12-04.md (Semafor delay report, OpenAI revenue report; context only)
 - Data gaps: no Q3 FY27 10-Q, so there are no Q3 balance sheet, cash flow, risk-factor, legal-proceedings or controls data. I found no filing on the Southeast Asia shipment pause. Analyst data are stale (last updated Nov 23).
+
+## 2026-12-07 (Monday, market open; data as of ~10:38 ET)
+
+**Filing status:** **There is still no Q3 FY27 10-Q, and no NT 10-Q / Form 12b-25 either.** The 10-Q was due Fri Dec 4, so it is now **late**. Under Rule 12b-25, the NT 10-Q is due by the end of today, Dec 7, at 5:30pm ET.
+
+### Filing check (get_sec_filing_index, since 2026-11-01; plus a form filter for 10-Q / NT 10-Q / 10-Q/A / 8-K / 12b-25 since 2026-11-15)
+| Form | Filed | What it is |
+|---|---|---|
+| 10-Q / NT 10-Q / 10-Q/A | **none** | The 10-Q is 1 business day past its Dec 4 deadline. No 12b-25 has been filed. |
+| 8-K | **none since Nov 23** | No new 8-K, so the Q4 guide has been neither withdrawn nor reaffirmed in a filing |
+| Form 4 (0001197647-26-000015) | Dec 4 | Director Tench Coxe. On 12/02 he made a **gift (code G) of 500,000 shares, at $0**, from a trust. After it he holds 22,671,360 by trust, 57,378 direct and 4,852,480 by profit-sharing trust. This is not an open-market sale, so it is neutral. |
+| Form 3 (0001197649-26-000015) | Dec 2 | Huang (already covered Dec 4) |
+
+- **None of the AVOID triggers can be checked**, because there is no 10-Q to check: restatement, material weakness, new SEC/DOJ language, an export-control accrual, total guarantees (vs. the $120B line), and Q3 OCF/NI (vs. the 60% line). The Q3 data gap is now **20 days old** (results came out Nov 17).
+
+### Price (get_equity_quotes, ~10:38 ET)
+| | Last | Prev close (Dec 4) | Move |
+|---|---|---|---|
+| NVDA | 131.26 | 138.81 | **-5.4%** |
+| SMH | 424.83 | 440.79 | -3.6% |
+| AMD | 430.96 | 451.14 | -4.5% |
+| AVGO | 310.77 | 317.18 | -2.0% |
+
+- NVDA is about 1.8 points worse than SMH today, and about 2.7 points worse on Dec 4. Some of the move is specific to NVDA, and the filing overhang is the obvious candidate (an inference, not verified).
+- The price is 5.4% above the Nov 20 low of $124.50. On FY27 EPS of $9.65 (Q4 is an estimate), the P/E is about **13.6x**.
+
+### Verdict: **HOLD, low confidence, leaning AVOID. No change yet.** The buy plan stays **suspended**.
+- No trigger has formally fired. No NT 10-Q has been filed, and the Dec 11 backstop has not been reached.
+- **Escalation:** if neither a 10-Q nor an NT 10-Q appears by **5:30pm ET today**, NVDA becomes a delinquent filer with no 12b-25 safe harbor, which is worse than filing an NT 10-Q. In that case, move to **AVOID** at the next check. Do not wait for Dec 11.
+- The other triggers are unchanged: an NT 10-Q means AVOID; no 10-Q by Dec 11 means AVOID; a 10-Q with a restatement, material weakness, new SEC/DOJ language or an export-control accrual means AVOID.
+- Re-check after 5:30pm ET today. The index may lag EDGAR.
+
+### Sources
+- get_sec_filing_index (NVDA), checked at ~10:38 ET on Dec 7, with and without the form filter
+- Form 4, Coxe: 0001197647-26-000015 (filed 2026-12-04), Table I and Filer Information
+- Robinhood get_equity_quotes (NVDA, SMH, AMD, AVGO)
+- FY27 EPS input ($9.65) taken from the Nov 28 / Dec 4 sections. It has not been re-verified today.
