@@ -46,22 +46,22 @@
       "vixAtEntry": 27.16,
       "breakeven": 598.99,
       "lastMark": {
-        "date": "2026-12-04",
-        "debit": 0.53,
-        "pnl": 47.64,
+        "date": "2026-12-07",
+        "debit": 0.58,
+        "pnl": 43.24,
         "greeks": {
-          "delta": 1.55,
-          "gamma": -0.0406,
-          "theta": 1.64,
-          "vega": -2.64
+          "delta": 1.84,
+          "gamma": -0.048,
+          "theta": 2.12,
+          "vega": -2.73
         },
         "cushion": {
-          "pct": 9.17,
-          "sd": 0.96,
-          "expectedMove": 57.11,
+          "pct": 8.06,
+          "sd": 0.92,
+          "expectedMove": 52.53,
           "status": "WATCH"
         },
-        "dte": 20
+        "dte": 17
       },
       "modelCheck": {
         "modelCredit": 1.05,
@@ -202,6 +202,23 @@
         "NO NEW TRADE: one spread at a time: a position is already open"
       ],
       "note": "Payrolls day: QQQ -2.6% to 654.99 from 672.16 close, VIX 21.4. Spread gave back profit (~47% captured vs ~71% Thu); still ~9% above 600 with 20 days left. Holding by rule (no stop; no thesis break)."
+    },
+    {
+      "date": "2026-12-07",
+      "time": "2026-12-07T15:11:26Z",
+      "spot": 648.35,
+      "vix": 22.7,
+      "rv20": 41.57,
+      "ivRv": 0.9,
+      "equity": 1042.94,
+      "benchmark": 1019.02,
+      "open": 1,
+      "riskUsed": 398.96,
+      "actions": [
+        "WATCH: QQQ 2026-12-24 600/595P QQQ 8.06% above short strike (0.92 expected moves); no stop by rule, holding",
+        "NO NEW TRADE: one spread at a time: a position is already open"
+      ],
+      "note": "QQQ -0.9% to 648.35 (Fri close 654.41); VIX 22.7. Spread ~43% captured, 17 days left, QQQ ~8% above 600 (above the ~620 level where the CFO would evaluate a discretionary close). Holding by rule. Fed + AVGO Wed."
     }
   ]
 }
