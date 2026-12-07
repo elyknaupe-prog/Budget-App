@@ -273,3 +273,6 @@ These multiples are cheaper still. They do not include the $108.5B guarantee boo
 - Form 4, Coxe: 0001197647-26-000015 (filed 2026-12-04), Table I and Filer Information
 - Robinhood get_equity_quotes (NVDA, SMH, AMD, AVGO)
 - FY27 EPS input ($9.65) taken from the Nov 28 / Dec 4 sections. It has not been re-verified today.
+
+## 2026-12-07 CFO ruling: AVOID (pending filing-index confirmation)
+News (research/news/2026-12-07.md, search-sourced) reports NVDA filed an NT 10-Q on Fri Dec 4 citing **material weaknesses** in internal control tied to the board's Huang investigation, and that prior control conclusions (incl. PwC's opinion) "should no longer be relied upon"; it says past statements are not misstated; new deadline Wed Dec 9. The Robinhood filing index did not show the NT 10-Q at ~10:38 ET (likely lag). Both an NT 10-Q and a material weakness are AVOID triggers under the desk rule, so the CFO moves NVDA to **AVOID** now. Re-check the index and the 10-Q on/after Dec 9. Exit from AVOID only via a fresh fundamentals re-rate after a clean, filed 10-Q. No short (DOJ says NVDA is a witness, not a target; binary 10-Q risk).
