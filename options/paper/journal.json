@@ -46,22 +46,22 @@
       "vixAtEntry": 27.16,
       "breakeven": 598.99,
       "lastMark": {
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "debit": 0.58,
-        "pnl": 43.24,
+        "pnl": 42.74,
         "greeks": {
-          "delta": 1.84,
-          "gamma": -0.048,
-          "theta": 2.12,
-          "vega": -2.73
+          "delta": 1.86,
+          "gamma": -0.0466,
+          "theta": 2.28,
+          "vega": -2.68
         },
         "cushion": {
-          "pct": 8.06,
+          "pct": 7.99,
           "sd": 0.92,
-          "expectedMove": 52.53,
+          "expectedMove": 51.96,
           "status": "WATCH"
         },
-        "dte": 17
+        "dte": 16
       },
       "modelCheck": {
         "modelCredit": 1.05,
@@ -219,6 +219,23 @@
         "NO NEW TRADE: one spread at a time: a position is already open"
       ],
       "note": "QQQ -0.9% to 648.35 (Fri close 654.41); VIX 22.7. Spread ~43% captured, 17 days left, QQQ ~8% above 600 (above the ~620 level where the CFO would evaluate a discretionary close). Holding by rule. Fed + AVGO Wed."
+    },
+    {
+      "date": "2026-12-08",
+      "time": "2026-12-08T15:09:11Z",
+      "spot": 647.97,
+      "vix": 22.6,
+      "rv20": 40.01,
+      "ivRv": 0.96,
+      "equity": 1042.94,
+      "benchmark": 1018.42,
+      "open": 1,
+      "riskUsed": 398.96,
+      "actions": [
+        "WATCH: QQQ 2026-12-24 600/595P QQQ 7.99% above short strike (0.92 expected moves); no stop by rule, holding",
+        "NO NEW TRADE: one spread at a time: a position is already open"
+      ],
+      "note": "QQQ +0.6% to 647.97 after closing 644.16 Mon; VIX 22.6. Spread ~42% captured, 16 days left, ~8% above 600 (above ~620 discretionary-review level). Holding into tomorrow's Fed + AVGO + NVDA 10-Q deadline."
     }
   ]
 }
