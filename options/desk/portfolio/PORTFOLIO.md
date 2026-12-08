@@ -1,13 +1,13 @@
 # Desk paper stock portfolio ($1,000 start, no real orders)
 
-**As of 2026-12-07:** equity **$989.84** (-1.02%) vs SPY **$988.79** (-1.12%). Cash $100.00. Realized P&L $0.00.
-Max drawdown: desk 1.8% / SPY 1.9%.
+**As of 2026-12-08:** equity **$987.68** (-1.23%) vs SPY **$986.39** (-1.36%). Cash $100.00. Realized P&L $0.00.
+Max drawdown: desk 2.0% / SPY 2.2%.
 
 ## Holdings
 
 | Symbol | Shares | Avg cost | Last | Value | P&L | Weight | Confidence | Thesis | Exit plan |
 |---|---|---|---|---|---|---|---|---|---|
-| SPY | 1.2306 | $731.37 | $723.11 | $889.84 | $-10.16 | 89.9% | high | Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys. | No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer. |
+| SPY | 1.2306 | $731.37 | $721.36 | $887.68 | $-12.32 | 89.9% | high | Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys. | No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer. |
 
 ## Trades
 
@@ -19,6 +19,7 @@ Max drawdown: desk 1.8% / SPY 1.9%.
 
 | Date | Equity | SPY | Positions | Note |
 |---|---|---|---|---|
+| 2026-12-08 | $987.68 | $986.39 | 1 | No trades. Pre-Fed day; NVDA NT 10-Q confirmed by multiple outlets (AVOID stands). |
 | 2026-12-07 | $989.84 | $988.79 | 1 | No trades. NVDA -> AVOID (reported NT 10-Q citing material weaknesses). |
 | 2026-12-04 | $999.14 | $999.12 | 1 | No trades. Payrolls -6k; AI-spend scare (OpenAI revenue report) hit chips. NVDA 10-Q not filed (HOLD, low conf., leaning AVOID). |
 | 2026-12-03 | $1005.57 | $1006.28 | 1 | No trades. CRM failed its post-earnings test (implied Q4 cut) -> AVOID; planned $150 buy cancelled. |
