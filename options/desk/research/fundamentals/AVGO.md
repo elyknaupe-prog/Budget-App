@@ -195,3 +195,109 @@ If the stock gaps down on a clean beat (the Dec 2025/Jun 2026 pattern), wait for
   - https://www.trefis.com/stock/avgo/articles/623354/what-just-happened-to-broadcom-stock/2026-11-06
   - https://www.tikr.com/blog/broadcom-and-qualcomm-each-lost-at-least-9-thursday-only-one-is-guiding-for-93-growth
 - Desk input: options/desk/research/news/2026-11-30.md
+
+## 2026-12-10 post-earnings (Thursday; prices as of ~10:38 ET)
+
+**Result: Claim A PASSED on all four items. Status is "test passed, awaiting 10-K."** The stock held above $278: the low today is $323.32. That leaves one buy condition open: the FY26 10-K must show AI-rack backstop exposure at or below ~$45B. **Verdict upgraded to BUY-candidate pending 10-K, confidence medium.** No buy until the 10-K is read.
+
+### The test, item by item
+| Item | Threshold | Reported | Source | Result |
+|---|---|---|---|---|
+| Q4 FY26 revenue | >= $34.8B | **$35.4B** (+97% y/y); segments sum to $35.44B | Web (Broadcom release via GuruFocus/Converge Digest; segments from 8-K Ex.99 snippet) | **PASS** |
+| AI semiconductor revenue | >= $21.7B | **$22.3B** (+245% y/y; ~63% of revenue) | Web (release/call coverage) | **PASS** |
+| Non-GAAP EPS | >= $3.75 | **$3.91** vs $3.75 estimate (RH tool); web consensus was $3.83 | Robinhood get_earnings_results | **PASS** (+4.3% vs the tool estimate) |
+| FY27 AI outlook | ~$115B kept or raised | **Raised to ~$125B**, stated on the call | Web (Reuters via TipRanks; aistockwire) | **PASS** |
+| Stock holds > $278 (buy condition) | > $278 | Today's low $323.32; last $328.81 | RH get_equity_historicals / quotes | **Holding** (so far today) |
+| 10-K backstop <= ~$45B (buy condition) | <= ~$45B | Not filed yet. The FY25 10-K was filed Dec 18, 2025, so the FY26 10-K should land around mid/late Dec | RH get_sec_filing_index (only the Dec 9 8-K so far) | **PENDING** |
+
+- Caveat on the FY27 outlook: per aistockwire/TipRanks, the written release *omitted* the $115B figure, and the $125B came only on the call. Aistockwire also says management "won't restate" the $230B FY28 line of sight. All web-sourced; verify against the transcript.
+- The 8-K (0001730168-26-000089, filed Dec 9) is listed in the RH index but is not readable through the tool (has_content false). All reported figures except EPS therefore come from web search.
+
+### Other reported figures (web-labeled unless noted)
+- Segments: Semiconductor Solutions **$26.53B** (+140% y/y). Infrastructure Software **$8.91B** (+28% y/y). Software growth held near Q3's +29%, which eases the one-off concern from Nov 30.
+- Cash flow: OCF $14.3B, capex **$0.9B** (Q3: $0.53B), FCF **$13.3B**. FCF margin is **~37.6%**, which **misses Claim B's 40% bar** (Q1-Q3: 41.5%, 46.3%, 46.2%). FCF was also below Q3's $13.67B on $5.8B more revenue.
+- Q1 FY27 guide: revenue **~$38.7B** (FactSet consensus $37.1B, per web), AI **~$26.0B**, adjusted operating margin ~66%. No gross-margin guide was found.
+- FY26 revenue: 9M actual $71.09B (tool/10-Qs) plus Q4 $35.4B (web) = **~$106.5B**.
+- GAAP gross margin, GAAP net income, receivables and RPO for Q4 were not found. RPO will come with the 10-K.
+
+### Google TPU order cut (Kuo report)
+- **Background (web):** Ming-Chi Kuo's November survey said Google cut planned 2027 shipments of the Broadcom-designed TPU 8i by ~1M units (~20%). Neither company confirmed it. Coverage links it to the Nov 20 -12.2% day.
+- **What management said (web):** no direct rebuttal of the Kuo number was found in the coverage. Indirectly, raising the FY27 AI outlook by $10B ($115B to $125B) is hard to square with a material Google cut, unless other customers more than offset it.
+- Tan said **Anthropic is on track to be Broadcom's largest XPU customer in 2027**, with ~5 GW of TPU 8i deployments. That eases the Google question, but it **raises concentration on the same customer the $43B backstop supports**.
+- Citi (web, via Stocktwits) argues Google demand is *increasing*, with TPU v8i upside in 2027-28, and named AVGO its top 2027 chip pick.
+- On the backstop, Tan said (Benzinga, web): "We expect them to be independent of the crutches we are providing as they grow bigger and bigger." That is not a number.
+- Morningstar (web) refers to backstops for "Anthropic **and OpenAI**". An OpenAI backstop is **not verified** in any filing the desk has seen. If it exists, it adds to the 10-K total and makes the <= ~$45B condition harder to meet.
+
+### Today's price move (Robinhood)
+- Dec 9 close **$316.37**. Today opened $323.96 and spiked to **$345.70 (+9.3%)** in the first 30 minutes, then faded to **$328.81 (+3.9%)** at 15:38Z. The intraday low is $323.32.
+- The first clean "beat and up" reaction since Mar 2026, but it gave back more than half of the opening spike within an hour. That fade is consistent with the post-beat history (4 of 6 prior beats closed down). The close matters more than the open.
+- QQQ is at $643.89 (-1.5%) on CPI day, so AVGO is outperforming the index by ~5.4 points. The QQQ 600 short strike is now **6.8%** below.
+
+### Analysts (get_equity_analyst_ratings)
+- 53 Buy, 3 Hold, 0 Sell. Mean target **$504.86**, low $350, high $690.
+- The tool's `updated_at` still reads Oct 27, 2026, yet the targets differ from the Nov 30 pull ($521.40 / $398.47 / $660). The data is stale or inconsistent; context only. The mean is +53% vs the current price.
+
+### Valuation update
+- On the Q1 FY27 EPS estimate ($4.01, RH, pre-report and likely to rise) x4, the stock is at **20.5x** at $328.81.
+- On the Q1 FY27 revenue guide ($38.7B) x4, P/S is ~10.0x (market cap ~$1.57T at 4.774B shares; share count from the Nov 30 pull).
+- The multiple is unchanged to slightly lower than Nov 30, and the outlook rose. The valuation case improved.
+
+### Scorecard (1-5), updated
+| Growth | Profitability | Balance sheet | Cash flow | Valuation | **Overall** |
+|---|---|---|---|---|---|
+| 5 | 5 | 3 (pending 10-K) | 4 (down from 5) | 4 (up from 3) | **4** |
+- **Cash flow cut to 4:** Q4 FCF margin fell to ~37.6% as capex rose to $0.9B. The cause is unknown: working capital, rack inventory or the backstop structure. Check receivables and inventory in the 10-K.
+- **Valuation raised to 4:** the outlook rose ~9% while the multiple stayed ~20x forward.
+
+### Bull case (updated)
+1. Beat and raise across the board: revenue $35.4B vs $34.8B guide, AI $22.3B vs $21.7B, Q1 guide $38.7B vs $37.1B consensus, FY27 AI ~$125B vs ~$115B (web).
+2. Semis segment revenue is +140% y/y. Software held +28%, so the Q3 software step-up looks durable rather than one-off.
+3. ~20x the (pre-revision) forward EPS estimate. Analysts' Q1 estimates likely rise toward the higher guide, which compresses the forward multiple further.
+
+### Bear case (updated)
+1. Customer concentration rose: Anthropic is to be the largest XPU customer in 2027, and it is the same counterparty behind the ~$43B residual-value backstop. A possible OpenAI backstop (Morningstar, unverified) adds to the exposure.
+2. FCF conversion slipped to ~37.6% from 46% even as revenue rose $5.8B q/q. That is the first sign that rack-scale and financed deals cost cash.
+3. The release itself dropped the $115B number, and the $125B exists only in call commentary. The stock gave back more than half of its +9.3% opening spike within an hour, the familiar sell-the-beat pattern.
+
+### What the market may be missing (re-stated, testable)
+- **Claim A: tested Dec 9, PASSED.**
+- **Claim B (quality): PARTIAL FAIL** on FCF margin (~37.6% vs >= 40%). GAAP gross margin is not yet known; test it in the 10-K.
+- **Claim C (backstop bounded): test is the FY26 10-K, expected ~Dec 16-23.** It passes only if total guarantees and residual-value support across all SPVs (Anthropic plus any OpenAI or June structure) are <= ~$45B and no liability is recognized.
+- **Also check in the 10-K:**
+  - RPO >= $179.2B.
+  - Receivables and inventory growth vs revenue, to explain the FCF dip.
+  - 10%-customer disclosure.
+
+### Red flags
+- Q4 FCF margin dropped to ~37.6% and capex rose ~70% q/q ($0.53B to $0.9B).
+- The FY27 AI number was omitted from the written release and given only verbally.
+- A possible additional (OpenAI) backstop, unverified.
+- More concentration on Anthropic.
+- The Dec 9 8-K text is not readable via the tool, so the numbers rest on web coverage of the release.
+
+### Verdict
+**BUY-candidate pending 10-K. Confidence: medium.** The earnings test passed on all four items, and the stock is holding well above $278.
+- **Execute the plan's $150 buy only after the FY26 10-K is read**, and only if all of the following hold:
+  - Backstop total <= ~$45B.
+  - No recognized liability.
+  - The stock is still above $278.
+- **Downgrade triggers:**
+  - To HOLD if the backstop total is $45-60B or FCF conversion is explained by receivables build.
+  - To AVOID if the backstop total is well above $45B (for example, a confirmed OpenAI structure adds a similar amount) or the stock loses $278.
+
+### Sources (2026-12-10)
+- Robinhood tools (Dec 10): get_earnings_results (AVGO Q4 FY26 EPS 3.91 vs 3.75); get_equity_quotes (AVGO, QQQ); get_equity_historicals (AVGO 30-min, Dec 10); get_financials (quarterly through Q3 FY26; Q4 not yet loaded); get_equity_analyst_ratings; get_sec_filing_index (8-K **0001730168-26-000089**, filed Dec 9, 2026, not readable through the tool).
+- Web, all labeled; snippets only:
+  - https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm
+  - https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026
+  - https://www.gurufocus.com/news/9249090/broadcom-inc-avgo-q4-2026-earnings-call-highlights-record-354-billion-revenue-ai-semiconductor-sales-surge-245-and-fy2027-ai-guidance-raised-to-125-billion
+  - https://convergedigest.com/broadcom-q4-fy2026-ai-semiconductor-ethernet-optics/
+  - https://in.investing.com/news/stock-market-news/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-5749875
+  - https://www.tipranks.com/news/broadcom-shares-avgo-tick-up-as-ai-sales-jump-245-and-2027-forecast-hits-125-billion
+  - https://aistockwire.com/blog/broadcom-avgo-q4-fy2026-earnings-ai-target-125-billion-december-2026
+  - https://www.tikr.com/blog/not-good-broadcom-loses-200-billion-as-chips-crash-and-google-reportedly-cuts-ai-chip-plans
+  - https://www.marketbeat.com/articles/broadcoms-google-tpu-scare-puts-a-new-spotlight-on-its-other-ai-customers/?amp=
+  - https://stocktwits.com/news-articles/markets/equity/broadcom-could-benefit-from-google-asking-for-more-not-less-citi-says-naming-avgo-stock-its-top-2027-chip-pick/cN5NT5DR9xf
+  - https://www.benzinga.com/trading-ideas/movers/26/12/64023583/broadcom-ceo-expects-ai-customers-to-outgrow-its-financial-crutches
+  - https://global.morningstar.com/en-ca/stocks/broadcom-earnings-be-greedy-when-others-are-fearful
+  - https://www.fxleaders.com/news/2026/12/09/broadcom-reports-q4-revenue-of-35-4-billion-avgo-stock-jumps-after-earnings-report/
