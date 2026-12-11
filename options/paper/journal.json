@@ -46,22 +46,22 @@
       "vixAtEntry": 27.16,
       "breakeven": 598.99,
       "lastMark": {
-        "date": "2026-12-10",
-        "debit": 0.52,
-        "pnl": 48.64,
+        "date": "2026-12-11",
+        "debit": 0.81,
+        "pnl": 19.54,
         "greeks": {
-          "delta": 1.82,
-          "gamma": -0.0533,
-          "theta": 2.73,
-          "vega": -2.68
+          "delta": 2.66,
+          "gamma": -0.0715,
+          "theta": 3.09,
+          "vega": -2.87
         },
         "cushion": {
-          "pct": 8.12,
-          "sd": 1.02,
-          "expectedMove": 47.94,
-          "status": "OK"
+          "pct": 5.84,
+          "sd": 0.77,
+          "expectedMove": 45.4,
+          "status": "WATCH"
         },
-        "dte": 14
+        "dte": 13
       },
       "modelCheck": {
         "modelCredit": 1.05,
@@ -268,6 +268,23 @@
         "NO NEW TRADE: one spread at a time: a position is already open"
       ],
       "note": "Day after Fed/AVGO/ADBE; CPI this morning. QQQ -0.8% to 648.69 (closed 653.69 Wed); VIX 22.0. Spread ~48% captured, 14 days left, 8.1% above 600. Holding by rule."
+    },
+    {
+      "date": "2026-12-11",
+      "time": "2026-12-11T15:11:16Z",
+      "spot": 635.03,
+      "vix": 25.44,
+      "rv20": 40.92,
+      "ivRv": 0.93,
+      "equity": 1019.94,
+      "benchmark": 998.08,
+      "open": 1,
+      "riskUsed": 398.96,
+      "actions": [
+        "WATCH: QQQ 2026-12-24 600/595P QQQ 5.84% above short strike (0.77 expected moves); no stop by rule, holding",
+        "NO NEW TRADE: one spread at a time: a position is already open"
+      ],
+      "note": "QQQ fell 3.2% Thu (653.69 -> 632.60 close) after the hawkish Fed/dots; +0.4% to 635.03 now; VIX 25.4. Spread profit down to ~20% of credit; 5.8% above 600 with 13 days left. Still above the ~620 discretionary-review level; holding by rule (no stop)."
     }
   ]
 }
