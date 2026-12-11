@@ -10,7 +10,7 @@
       "thesis": "Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys.",
       "exitPlan": "No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer.",
       "confidence": "high",
-      "lastPrice": 714.24
+      "lastPrice": 705.78
     }
   },
   "trades": [
@@ -109,6 +109,15 @@
       "benchmark": 976.66,
       "positions": 1,
       "note": "No trades. Fed +25bp hawkish dots; CPI in line; AVGO passed test (awaiting 10-K); NVDA 10-Q filed with material weakness (AVOID stands)."
+    },
+    {
+      "date": "2026-12-11",
+      "time": "2026-12-11T15:39:00Z",
+      "equity": 968.51,
+      "cash": 100,
+      "benchmark": 965.09,
+      "positions": 1,
+      "note": "No trades. Thu selloff (S&P -2.9%) on AI-financing stress + hawkish Fed; AVGO plan flagged for counterparty risk."
     }
   ],
   "benchmark": {

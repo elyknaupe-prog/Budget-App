@@ -1,13 +1,13 @@
 # Desk paper stock portfolio ($1,000 start, no real orders)
 
-**As of 2026-12-10:** equity **$978.92** (-2.11%) vs SPY **$976.66** (-2.33%). Cash $100.00. Realized P&L $0.00.
-Max drawdown: desk 2.8% / SPY 3.1%.
+**As of 2026-12-11:** equity **$968.51** (-3.15%) vs SPY **$965.09** (-3.49%). Cash $100.00. Realized P&L $0.00.
+Max drawdown: desk 3.9% / SPY 4.3%.
 
 ## Holdings
 
 | Symbol | Shares | Avg cost | Last | Value | P&L | Weight | Confidence | Thesis | Exit plan |
 |---|---|---|---|---|---|---|---|---|---|
-| SPY | 1.2306 | $731.37 | $714.24 | $878.92 | $-21.08 | 89.8% | high | Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys. | No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer. |
+| SPY | 1.2306 | $731.37 | $705.78 | $868.51 | $-31.49 | 89.7% | high | Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys. | No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer. |
 
 ## Trades
 
@@ -19,6 +19,7 @@ Max drawdown: desk 2.8% / SPY 3.1%.
 
 | Date | Equity | SPY | Positions | Note |
 |---|---|---|---|---|
+| 2026-12-11 | $968.51 | $965.09 | 1 | No trades. Thu selloff (S&P -2.9%) on AI-financing stress + hawkish Fed; AVGO plan flagged for counterparty risk. |
 | 2026-12-10 | $978.92 | $976.66 | 1 | No trades. Fed +25bp hawkish dots; CPI in line; AVGO passed test (awaiting 10-K); NVDA 10-Q filed with material weakness (AVOID stands). |
 | 2026-12-09 | $992.27 | $991.49 | 1 | No trades. Fed 2pm + AVGO/ADBE after close + NVDA 10-Q deadline today. |
 | 2026-12-08 | $987.68 | $986.39 | 1 | No trades. Pre-Fed day; NVDA NT 10-Q confirmed by multiple outlets (AVOID stands). |
