@@ -46,22 +46,22 @@
       "vixAtEntry": 27.16,
       "breakeven": 598.99,
       "lastMark": {
-        "date": "2026-12-11",
-        "debit": 0.81,
-        "pnl": 19.54,
+        "date": "2026-12-14",
+        "debit": 0.34,
+        "pnl": 66.84,
         "greeks": {
-          "delta": 2.66,
-          "gamma": -0.0715,
-          "theta": 3.09,
-          "vega": -2.87
+          "delta": 1.6,
+          "gamma": -0.0564,
+          "theta": 3.37,
+          "vega": -2.31
         },
         "cushion": {
-          "pct": 5.84,
-          "sd": 0.77,
-          "expectedMove": 45.4,
-          "status": "WATCH"
+          "pct": 8.1,
+          "sd": 1.2,
+          "expectedMove": 40.48,
+          "status": "OK"
         },
-        "dte": 13
+        "dte": 10
       },
       "modelCheck": {
         "modelCredit": 1.05,
@@ -285,6 +285,22 @@
         "NO NEW TRADE: one spread at a time: a position is already open"
       ],
       "note": "QQQ fell 3.2% Thu (653.69 -> 632.60 close) after the hawkish Fed/dots; +0.4% to 635.03 now; VIX 25.4. Spread profit down to ~20% of credit; 5.8% above 600 with 13 days left. Still above the ~620 discretionary-review level; holding by rule (no stop)."
+    },
+    {
+      "date": "2026-12-14",
+      "time": "2026-12-14T15:10:43Z",
+      "spot": 648.59,
+      "vix": 22.51,
+      "rv20": 41.15,
+      "ivRv": 0.92,
+      "equity": 1066.94,
+      "benchmark": 1019.39,
+      "open": 1,
+      "riskUsed": 398.96,
+      "actions": [
+        "NO NEW TRADE: one spread at a time: a position is already open"
+      ],
+      "note": "QQQ +1.3% to 648.59 (Fri close 640.57); VIX 22.5. Spread ~66% captured, 10 days left, 8.1% above 600. Below ~80% discretionary bar; holding into ORCL tonight."
     }
   ]
 }
