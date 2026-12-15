@@ -3,14 +3,14 @@
 Strategy: QQQ put credit spreads, short ~0.2 delta, 35-52 DTE, entered at the 10:07 ET run, max loss <= 45% of equity per trade,
 <= 45% total. Rules v2: hold to expiration, no stop; on expiration morning let it expire if QQQ is 2%+ above the short strike, else close. Fills use Robinhood "high fill rate" prices + fees.
 
-**As of 2026-12-14:** equity **$1066.94** (6.69%) vs buy-and-hold QQQ **$1019.39** (1.94%).
+**As of 2026-12-15:** equity **$1036.94** (3.69%) vs buy-and-hold QQQ **$996.72** (-0.33%).
 Closed trades: 0 (0 winners), realized P&L $0.00. Open: 1, risk in use $399.
 
 ## Open positions
 
 | Spread | Opened | DTE | Credit | Max loss | Breakeven | P&L now | Delta $/pt | Theta $/day | Vega $/vol | Cushion | Status |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| QQQ 2026-12-24 600/595P | 2026-11-24 | 10 | $101 | $399 | 598.99 | $66.84 | 1.6 | 3.37 | -2.31 | 8.1% / 1.2 EM | OK |
+| QQQ 2026-12-24 600/595P | 2026-11-24 | 9 | $101 | $399 | 598.99 | $36.94 | 2.68 | 4.44 | -2.75 | 5.69% / 0.9 EM | WATCH |
 
 Delta: $ gained per $1 QQQ rise. Theta: $ earned per day from time decay. Vega: $ change per 1-point rise in implied vol. Cushion: % and expected moves (EM = 1 std-dev to expiry) above the short strike.
 
@@ -18,7 +18,7 @@ Delta: $ gained per $1 QQQ rise. Theta: $ earned per day from time decay. Vega: 
 
 | Week of | Days | Equity (end) | Change | Change % | Buy & hold % | Opened | Closed | Realized P&L |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-14 | 1 | $1066.94 | $47 | 4.61% | 2.14% | 0 | 0 | $0 |
+| 2026-12-14 | 2 | $1036.94 | $17 | 1.67% | -0.14% | 0 | 0 | $0 |
 | 2026-12-07 | 5 | $1019.94 | $-28 | -2.67% | -3.05% | 0 | 0 | $0 |
 | 2026-11-30 | 5 | $1047.94 | $51 | 5.12% | 2.57% | 0 | 0 | $0 |
 | 2026-11-23 | 3 | $996.94 | $-3.06 | -0.31% | 0.37% | 1 | 0 | $0 |
@@ -30,8 +30,8 @@ Delta: $ gained per $1 QQQ rise. Theta: $ earned per day from time decay. Vega: 
 | Trades closed | 0 |
 | Win rate | n/a (backtest: ~91-97%) |
 | Avg win / avg loss | $0.00 / $0.00 |
-| Max drawdown: journal / buy & hold | 6.1% / 4.9% |
-| Days logged | 14 |
+| Max drawdown: journal / buy & hold | 6.1% / 5.1% |
+| Days logged | 15 |
 | Backtest model vs real credit at entry | 0.99x (1.00 = exact; below 1 = backtest was conservative) |
 
 ## Closed trades
@@ -43,6 +43,7 @@ Delta: $ gained per $1 QQQ rise. Theta: $ earned per day from time decay. Vega: 
 
 | Date | QQQ | VIX | IV/RV | Equity | Buy & hold | Actions | Note |
 |---|---|---|---|---|---|---|---|
+| 2026-12-15 | 634.16 | 24.84 | 0.96 | $1036.94 | $996.72 | WATCH: QQQ 2026-12-24 600/595P QQQ 5.69% above short strike (0.9 expected moves); no stop by rule, holding; NO NEW TRADE: one spread at a time: a position is already open | QQQ closed Mon 631.80 (-1.4% from 640.57 Fri, reversing the morning bounce); +0.4% to 634.16 after ORCL; VIX 24.8. Spread ~37% captured, 9 days left, 5.7% above 600; above ~620 review level. Holding by rule. |
 | 2026-12-14 | 648.59 | 22.51 | 0.92 | $1066.94 | $1019.39 | NO NEW TRADE: one spread at a time: a position is already open | QQQ +1.3% to 648.59 (Fri close 640.57); VIX 22.5. Spread ~66% captured, 10 days left, 8.1% above 600. Below ~80% discretionary bar; holding into ORCL tonight. |
 | 2026-12-11 | 635.03 | 25.44 | 0.93 | $1019.94 | $998.08 | WATCH: QQQ 2026-12-24 600/595P QQQ 5.84% above short strike (0.77 expected moves); no stop by rule, holding; NO NEW TRADE: one spread at a time: a position is already open | QQQ fell 3.2% Thu (653.69 -> 632.60 close) after the hawkish Fed/dots; +0.4% to 635.03 now; VIX 25.4. Spread profit down to ~20% of credit; 5.8% above 600 with 13 days left. Still above the ~620 discretionary-review level; holding by rule (no stop). |
 | 2026-12-10 | 648.69 | 22.02 | 0.96 | $1048.94 | $1019.55 | NO NEW TRADE: one spread at a time: a position is already open | Day after Fed/AVGO/ADBE; CPI this morning. QQQ -0.8% to 648.69 (closed 653.69 Wed); VIX 22.0. Spread ~48% captured, 14 days left, 8.1% above 600. Holding by rule. |

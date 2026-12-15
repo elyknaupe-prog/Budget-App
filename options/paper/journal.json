@@ -46,22 +46,22 @@
       "vixAtEntry": 27.16,
       "breakeven": 598.99,
       "lastMark": {
-        "date": "2026-12-14",
-        "debit": 0.34,
-        "pnl": 66.84,
+        "date": "2026-12-15",
+        "debit": 0.64,
+        "pnl": 36.94,
         "greeks": {
-          "delta": 1.6,
-          "gamma": -0.0564,
-          "theta": 3.37,
-          "vega": -2.31
+          "delta": 2.68,
+          "gamma": -0.0861,
+          "theta": 4.44,
+          "vega": -2.75
         },
         "cushion": {
-          "pct": 8.1,
-          "sd": 1.2,
-          "expectedMove": 40.48,
-          "status": "OK"
+          "pct": 5.69,
+          "sd": 0.9,
+          "expectedMove": 38.13,
+          "status": "WATCH"
         },
-        "dte": 10
+        "dte": 9
       },
       "modelCheck": {
         "modelCredit": 1.05,
@@ -301,6 +301,23 @@
         "NO NEW TRADE: one spread at a time: a position is already open"
       ],
       "note": "QQQ +1.3% to 648.59 (Fri close 640.57); VIX 22.5. Spread ~66% captured, 10 days left, 8.1% above 600. Below ~80% discretionary bar; holding into ORCL tonight."
+    },
+    {
+      "date": "2026-12-15",
+      "time": "2026-12-15T15:10:25Z",
+      "spot": 634.16,
+      "vix": 24.84,
+      "rv20": 40.09,
+      "ivRv": 0.96,
+      "equity": 1036.94,
+      "benchmark": 996.72,
+      "open": 1,
+      "riskUsed": 398.96,
+      "actions": [
+        "WATCH: QQQ 2026-12-24 600/595P QQQ 5.69% above short strike (0.9 expected moves); no stop by rule, holding",
+        "NO NEW TRADE: one spread at a time: a position is already open"
+      ],
+      "note": "QQQ closed Mon 631.80 (-1.4% from 640.57 Fri, reversing the morning bounce); +0.4% to 634.16 after ORCL; VIX 24.8. Spread ~37% captured, 9 days left, 5.7% above 600; above ~620 review level. Holding by rule."
     }
   ]
 }
