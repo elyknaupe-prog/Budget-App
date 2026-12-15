@@ -1,13 +1,13 @@
 # Desk paper stock portfolio ($1,000 start, no real orders)
 
-**As of 2026-12-14:** equity **$972.74** (-2.73%) vs SPY **$969.79** (-3.02%). Cash $100.00. Realized P&L $0.00.
-Max drawdown: desk 3.9% / SPY 4.3%.
+**As of 2026-12-15:** equity **$955.12** (-4.49%) vs SPY **$950.21** (-4.98%). Cash $100.00. Realized P&L $0.00.
+Max drawdown: desk 5.2% / SPY 5.8%.
 
 ## Holdings
 
 | Symbol | Shares | Avg cost | Last | Value | P&L | Weight | Confidence | Thesis | Exit plan |
 |---|---|---|---|---|---|---|---|---|---|
-| SPY | 1.2306 | $731.37 | $709.22 | $872.74 | $-27.26 | 89.7% | high | Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys. | No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer. |
+| SPY | 1.2306 | $731.37 | $694.90 | $855.12 | $-44.88 | 89.5% | high | Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys. | No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer. |
 
 ## Trades
 
@@ -19,6 +19,7 @@ Max drawdown: desk 3.9% / SPY 4.3%.
 
 | Date | Equity | SPY | Positions | Note |
 |---|---|---|---|---|
+| 2026-12-15 | $955.12 | $950.21 | 1 | No trades. ORCL beat (gain-flattered EPS, RPO down); hot core PPI; banks in bear market; AVGO 10-K not yet filed. |
 | 2026-12-14 | $972.74 | $969.79 | 1 | No trades. Relief bounce; ORCL tonight; AVGO 10-K pending. |
 | 2026-12-11 | $968.51 | $965.09 | 1 | No trades. Thu selloff (S&P -2.9%) on AI-financing stress + hawkish Fed; AVGO plan flagged for counterparty risk. |
 | 2026-12-10 | $978.92 | $976.66 | 1 | No trades. Fed +25bp hawkish dots; CPI in line; AVGO passed test (awaiting 10-K); NVDA 10-Q filed with material weakness (AVOID stands). |

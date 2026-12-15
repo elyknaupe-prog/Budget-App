@@ -301,3 +301,40 @@ If the stock gaps down on a clean beat (the Dec 2025/Jun 2026 pattern), wait for
   - https://www.benzinga.com/trading-ideas/movers/26/12/64023583/broadcom-ceo-expects-ai-customers-to-outgrow-its-financial-crutches
   - https://global.morningstar.com/en-ca/stocks/broadcom-earnings-be-greedy-when-others-are-fearful
   - https://www.fxleaders.com/news/2026/12/09/broadcom-reports-q4-revenue-of-35-4-billion-avgo-stock-jumps-after-earnings-report/
+
+## 2026-12-15 10-K check (Tuesday; price as of ~10:37 ET)
+
+**Result: the FY26 10-K is NOT filed yet. The buy stays blocked. Verdict unchanged: BUY-candidate pending 10-K, confidence medium.**
+
+- **Filing check:** RH get_sec_filing_index (AVGO, since 2025-12-01) lists nothing after the Dec 9 8-K (0001730168-26-000089). No 10-K, 10-K/A, NT 10-K or new 8-K.
+- **Prior 10-K dates (RH index):**
+  - FY25: 2025-12-18 (0001730168-25-000121).
+  - FY24: 2024-12-20 (0001730168-24-000139).
+  - FY23: 2023-12-14 (0001730168-23-000096).
+  - On that pattern, expect the FY26 10-K around Dec 16-23.
+- **Stock condition (> $278):** last trade **$352.155** (15:37Z), up 1.2% from the Dec 14 close of $348.12. **Holding, with a cushion of ~27%.**
+
+### CFO counterparty check (from reports/2026-12-11.md), status
+| Condition | Status |
+|---|---|
+| Total AI-rack backstop across all SPVs <= ~$45B | PENDING: needs the 10-K guarantees/contingencies note |
+| No liability booked for the backstop | PENDING: 10-K |
+| No draw or impairment on the backstop | PENDING: 10-K, including the subsequent-events note |
+| No change in customer commitments | PENDING: 10-K RPO (>= $179.2B), 10%-customer disclosure, commitments note |
+| Stock > $278 | **PASS** ($352.16) |
+| AI-financing stress not worsening before the 10-K (deferral trigger) | Not assessed here. The news analyst covers this, including the ORCL Dec 14 read. |
+
+### Action
+- **No buy.** Re-run this check daily until the 10-K appears.
+- Once it is filed, read these notes in order:
+  1. Guarantees / commitments and contingencies.
+  2. VIE / SPV.
+  3. Subsequent events.
+  4. Concentration (10% customers).
+  5. RPO.
+  6. Receivables and inventory (to explain the Q4 FCF dip to ~37.6%).
+- **Note:** past AVGO filings show `has_content: false` in the RH tool, so the 10-K text may not be readable there. If it isn't, use get_sec_filing_facts (for example GuaranteeObligationsMaximumExposure, RevenueRemainingPerformanceObligation, ConcentrationRiskPercentage1) or the EDGAR document, and label the source.
+
+### Sources (2026-12-15)
+- RH get_sec_filing_index (AVGO, all forms since 2025-12-01; 10-K since 2023-11-01).
+- RH get_equity_quotes (AVGO, 15:37Z).

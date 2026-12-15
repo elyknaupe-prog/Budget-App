@@ -26,3 +26,5 @@ Write `options/desk/research/news/YYYY-MM-DD.md` (today's date) with:
 - **Sources** — every URL you used
 
 Rules: cite a source for every claim; mark anything unconfirmed or rumor as such; no trade recommendations with sizes (that is the stock trader's and CFO's job). Return a 5-line summary of the briefing as your final message.
+
+Note on the desk's options position: the QQQ put spread runs on rules v2 (hold to expiration, decision on expiry morning). There is no 7-DTE close; do not report one.
