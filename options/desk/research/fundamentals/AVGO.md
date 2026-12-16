@@ -338,3 +338,17 @@ If the stock gaps down on a clean beat (the Dec 2025/Jun 2026 pattern), wait for
 ### Sources (2026-12-15)
 - RH get_sec_filing_index (AVGO, all forms since 2025-12-01; 10-K since 2023-11-01).
 - RH get_equity_quotes (AVGO, 15:37Z).
+
+## 2026-12-16 10-K check (Wednesday; price as of ~10:37 ET)
+
+**Result: the FY26 10-K is NOT filed yet. The buy stays blocked. Verdict unchanged: BUY-candidate pending 10-K, confidence medium.**
+
+- **Filing check:** RH get_sec_filing_index (AVGO, since 2026-12-01) still lists only the Dec 9 8-K (0001730168-26-000089). No 10-K, 10-K/A, NT 10-K or new 8-K.
+- **Timing:** the expected window is Dec 16-23 (FY25 10-K was filed 2025-12-18; FY24 on 2024-12-20).
+- **Stock condition (> $278):** last trade **$360.26** (15:37Z), up 2.9% from the Dec 15 official close of $349.95. **PASS, with a cushion of ~30%.**
+- **Backstop exposure <= ~$45B, no liability booked, no draw/impairment, no change in customer commitments:** all still **PENDING** on the 10-K.
+- **Action:** no buy. Re-check tomorrow (2026-12-17).
+
+### Sources (2026-12-16)
+- RH get_sec_filing_index (AVGO, all forms since 2026-12-01).
+- RH get_equity_quotes (AVGO, 15:37Z; close 2026-12-15 from sip-list-exchange-close).
