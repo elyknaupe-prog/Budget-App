@@ -46,22 +46,22 @@
       "vixAtEntry": 27.16,
       "breakeven": 598.99,
       "lastMark": {
-        "date": "2026-12-15",
-        "debit": 0.64,
-        "pnl": 36.94,
+        "date": "2026-12-16",
+        "debit": 0.54,
+        "pnl": 46.64,
         "greeks": {
-          "delta": 2.68,
-          "gamma": -0.0861,
-          "theta": 4.44,
-          "vega": -2.75
+          "delta": 2.55,
+          "gamma": -0.093,
+          "theta": 5.3,
+          "vega": -2.82
         },
         "cushion": {
-          "pct": 5.69,
-          "sd": 0.9,
-          "expectedMove": 38.13,
-          "status": "WATCH"
+          "pct": 6,
+          "sd": 1.04,
+          "expectedMove": 34.75,
+          "status": "OK"
         },
-        "dte": 9
+        "dte": 8
       },
       "modelCheck": {
         "modelCredit": 1.05,
@@ -318,6 +318,22 @@
         "NO NEW TRADE: one spread at a time: a position is already open"
       ],
       "note": "QQQ closed Mon 631.80 (-1.4% from 640.57 Fri, reversing the morning bounce); +0.4% to 634.16 after ORCL; VIX 24.8. Spread ~37% captured, 9 days left, 5.7% above 600; above ~620 review level. Holding by rule."
+    },
+    {
+      "date": "2026-12-16",
+      "time": "2026-12-16T15:10:23Z",
+      "spot": 635.99,
+      "vix": 24.58,
+      "rv20": 40.45,
+      "ivRv": 0.91,
+      "equity": 1046.94,
+      "benchmark": 999.59,
+      "open": 1,
+      "riskUsed": 398.96,
+      "actions": [
+        "NO NEW TRADE: one spread at a time: a position is already open"
+      ],
+      "note": "QQQ closed Tue 626.53 (lowest close since entry week; still above ~620 review level), +1.5% to 635.99 now; VIX 24.6. Spread ~46% captured, 8 days left, 6.0% above 600. Holding by rule. Retail sales today, MU Thu, opex+rebalance Fri."
     }
   ]
 }
