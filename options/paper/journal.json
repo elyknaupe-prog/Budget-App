@@ -21,12 +21,13 @@
     "feePerContractLeg": 0.03
   },
   "startDate": "2026-11-24",
-  "cash": 1100.94,
+  "cash": 1089.48,
   "benchmark": {
     "shares": 1.5717092337917484,
     "startSpot": 636.25
   },
-  "open": [
+  "open": [],
+  "closed": [
     {
       "id": "QQQ 2026-12-24 600/595P",
       "openDate": "2026-11-24",
@@ -46,32 +47,35 @@
       "vixAtEntry": 27.16,
       "breakeven": 598.99,
       "lastMark": {
-        "date": "2026-12-16",
-        "debit": 0.54,
-        "pnl": 46.64,
+        "date": "2026-12-17",
+        "debit": 0.11,
+        "pnl": 89.54,
         "greeks": {
-          "delta": 2.55,
-          "gamma": -0.093,
-          "theta": 5.3,
-          "vega": -2.82
+          "delta": 0.74,
+          "gamma": -0.0444,
+          "theta": 2.8,
+          "vega": -1.25
         },
         "cushion": {
-          "pct": 6,
-          "sd": 1.04,
-          "expectedMove": 34.75,
+          "pct": 9.84,
+          "sd": 1.67,
+          "expectedMove": 35.46,
           "status": "OK"
         },
-        "dte": 8
+        "dte": 7
       },
       "modelCheck": {
         "modelCredit": 1.05,
         "realMidCredit": 1.06,
         "ratio": 0.99
       },
-      "shortIv": 0.381395
+      "shortIv": 0.381395,
+      "exitDate": "2026-12-17",
+      "exitDebit": 0.11,
+      "reason": "discretionary: 89% of max profit captured with 7 days left; ~$11 left vs ~$386 risk through MU earnings, Dec 18 triple witching/Nasdaq-100 rebalance and Jan-hike repricing",
+      "pnl": 89.48
     }
   ],
-  "closed": [],
   "days": [
     {
       "date": "2026-11-24",
@@ -334,6 +338,23 @@
         "NO NEW TRADE: one spread at a time: a position is already open"
       ],
       "note": "QQQ closed Tue 626.53 (lowest close since entry week; still above ~620 review level), +1.5% to 635.99 now; VIX 24.6. Spread ~46% captured, 8 days left, 6.0% above 600. Holding by rule. Retail sales today, MU Thu, opex+rebalance Fri."
+    },
+    {
+      "date": "2026-12-17",
+      "time": "2026-12-17T15:10:30Z",
+      "spot": 659.06,
+      "vix": 21.24,
+      "rv20": 42.14,
+      "ivRv": 0.92,
+      "equity": 1089.48,
+      "benchmark": 1035.85,
+      "open": 0,
+      "riskUsed": 0,
+      "actions": [
+        "CLOSE QQQ 2026-12-24 600/595P (discretionary: 89% of max profit captured with 7 days left; ~$11 left vs ~$386 risk through MU earnings, Dec 18 triple witching/Nasdaq-100 rebalance and Jan-hike repricing) pay 0.11 -> P&L $89.48",
+        "NO NEW TRADE: no candidate quotes"
+      ],
+      "note": "QQQ +3.1% to 659.06 (closed 638.94 Wed); VIX 21.2. Spread ~89% of credit captured with 7 days left: remaining ~$11 upside vs ~$386 risk through MU tonight, Fri triple witching + Nasdaq-100 rebalance and ~80% Jan-hike odds. DISCRETIONARY CLOSE per owner grant (bar: >=~80% captured with real event risk left). Scored vs holding in the monthly review."
     }
   ]
 }
