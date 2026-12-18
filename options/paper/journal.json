@@ -21,12 +21,56 @@
     "feePerContractLeg": 0.03
   },
   "startDate": "2026-11-24",
-  "cash": 1089.48,
+  "cash": 1160.42,
   "benchmark": {
     "shares": 1.5717092337917484,
     "startSpot": 636.25
   },
-  "open": [],
+  "open": [
+    {
+      "id": "QQQ 2027-01-22 625/620P",
+      "openDate": "2026-12-18",
+      "expiry": "2027-01-22",
+      "shortStrike": 625,
+      "longStrike": 620,
+      "width": 5,
+      "shortId": "e42ee442-544b-41df-bcda-30f35b13c79f",
+      "longId": "9c2a963b-fbfa-4909-8c3f-7616f36f847d",
+      "shortFill": 6.628,
+      "longFill": 5.92,
+      "credit": 0.71,
+      "maxLoss": 429.26,
+      "fees": 0.06,
+      "shortDelta": -0.202261,
+      "shortIv": 0.272468,
+      "spotAtEntry": 665.525,
+      "vixAtEntry": 19.31,
+      "breakeven": 624.29,
+      "modelCheck": {
+        "modelCredit": 0.75,
+        "realMidCredit": 0.73,
+        "ratio": 1.03
+      },
+      "lastMark": {
+        "date": "2026-12-18",
+        "debit": 0.71,
+        "pnl": -0.06,
+        "greeks": {
+          "delta": 2.09,
+          "gamma": -0.0407,
+          "theta": 0.82,
+          "vega": -3.77
+        },
+        "cushion": {
+          "pct": 6.48,
+          "sd": 0.72,
+          "expectedMove": 56.15,
+          "status": "WATCH"
+        },
+        "dte": 35
+      }
+    }
+  ],
   "closed": [
     {
       "id": "QQQ 2026-12-24 600/595P",
@@ -355,6 +399,22 @@
         "NO NEW TRADE: no candidate quotes"
       ],
       "note": "QQQ +3.1% to 659.06 (closed 638.94 Wed); VIX 21.2. Spread ~89% of credit captured with 7 days left: remaining ~$11 upside vs ~$386 risk through MU tonight, Fri triple witching + Nasdaq-100 rebalance and ~80% Jan-hike odds. DISCRETIONARY CLOSE per owner grant (bar: >=~80% captured with real event risk left). Scored vs holding in the monthly review."
+    },
+    {
+      "date": "2026-12-18",
+      "time": "2026-12-18T15:10:47Z",
+      "spot": 665.525,
+      "vix": 19.31,
+      "rv20": 43.51,
+      "ivRv": 0.63,
+      "equity": 1089.42,
+      "benchmark": 1046.01,
+      "open": 1,
+      "riskUsed": 429.26,
+      "actions": [
+        "OPEN QQQ 2027-01-22 625/620P: sell 625P @6.628, buy 620P @5.92, credit $71, max loss $429, breakeven 624.29"
+      ],
+      "note": "QQQ 665.5 (-0.3% after Thu +4.5% chip-export rally to 667.39); VIX 19.3. MU reported last night. Triple witching + Nasdaq-100 rebalance at today's close. No spread open; new v2 entry Jan-22 (35 DTE)."
     }
   ]
 }
