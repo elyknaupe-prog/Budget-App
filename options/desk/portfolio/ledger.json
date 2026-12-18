@@ -10,7 +10,7 @@
       "thesis": "Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys.",
       "exitPlan": "No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer.",
       "confidence": "high",
-      "lastPrice": 711.47
+      "lastPrice": 721.93
     }
   },
   "trades": [
@@ -154,6 +154,15 @@
       "benchmark": 972.87,
       "positions": 1,
       "note": "No trades. AVGO FY26 10-K filed Dec 16: buy check FAILED (guarantee exposure ~$72B vs <=$45B limit) -> AVOID. Stock-trader skipped (no plan can trigger)."
+    },
+    {
+      "date": "2026-12-18",
+      "time": "2026-12-18T15:41:24Z",
+      "equity": 988.38,
+      "cash": 100,
+      "benchmark": 987.17,
+      "positions": 1,
+      "note": "No trades. MU beat but -10.6%; fundamentals verdict WATCH (entry: weekly close > $860). SPY ex-dividend today (~$2.34/sh); ledger does not credit dividends (book and benchmark both omit; ~$3 gap)."
     }
   ],
   "benchmark": {

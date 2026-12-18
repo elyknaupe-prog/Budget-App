@@ -1,13 +1,13 @@
 # Desk paper stock portfolio ($1,000 start, no real orders)
 
-**As of 2026-12-17:** equity **$975.51** (-2.45%) vs SPY **$972.87** (-2.71%). Cash $100.00. Realized P&L $0.00.
+**As of 2026-12-18:** equity **$988.38** (-1.16%) vs SPY **$987.17** (-1.28%). Cash $100.00. Realized P&L $0.00.
 Max drawdown: desk 5.8% / SPY 6.4%.
 
 ## Holdings
 
 | Symbol | Shares | Avg cost | Last | Value | P&L | Weight | Confidence | Thesis | Exit plan |
 |---|---|---|---|---|---|---|---|---|---|
-| SPY | 1.2306 | $731.37 | $711.47 | $875.51 | $-24.49 | 89.7% | high | Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys. | No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer. |
+| SPY | 1.2306 | $731.37 | $721.93 | $888.38 | $-11.62 | 89.9% | high | Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys. | No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer. |
 
 ## Trades
 
@@ -19,6 +19,7 @@ Max drawdown: desk 5.8% / SPY 6.4%.
 
 | Date | Equity | SPY | Positions | Note |
 |---|---|---|---|---|
+| 2026-12-18 | $988.38 | $987.17 | 1 | No trades. MU beat but -10.6%; fundamentals verdict WATCH (entry: weekly close > $860). SPY ex-dividend today (~$2.34/sh); ledger does not credit dividends (book and benchmark both omit; ~$3 gap). |
 | 2026-12-17 | $975.51 | $972.87 | 1 | No trades. AVGO FY26 10-K filed Dec 16: buy check FAILED (guarantee exposure ~$72B vs <=$45B limit) -> AVOID. Stock-trader skipped (no plan can trigger). |
 | 2026-12-16 | $949.5 | $943.96 | 1 | No trades. AVGO 10-K still pending; ~80% Jan-hike odds after hot core PPI. |
 | 2026-12-15 | $955.12 | $950.21 | 1 | No trades. ORCL beat (gain-flattered EPS, RPO down); hot core PPI; banks in bear market; AVGO 10-K not yet filed. |
