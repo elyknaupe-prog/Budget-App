@@ -52,22 +52,22 @@
         "ratio": 1.03
       },
       "lastMark": {
-        "date": "2026-12-18",
-        "debit": 0.71,
-        "pnl": -0.06,
+        "date": "2026-12-21",
+        "debit": 0.51,
+        "pnl": 20.34,
         "greeks": {
-          "delta": 2.09,
-          "gamma": -0.0407,
-          "theta": 0.82,
-          "vega": -3.77
+          "delta": 1.66,
+          "gamma": -0.0426,
+          "theta": 0.86,
+          "vega": -3.56
         },
         "cushion": {
-          "pct": 6.48,
-          "sd": 0.72,
-          "expectedMove": 56.15,
+          "pct": 7.76,
+          "sd": 0.91,
+          "expectedMove": 53.17,
           "status": "WATCH"
         },
-        "dte": 35
+        "dte": 32
       }
     }
   ],
@@ -415,6 +415,23 @@
         "OPEN QQQ 2027-01-22 625/620P: sell 625P @6.628, buy 620P @5.92, credit $71, max loss $429, breakeven 624.29"
       ],
       "note": "QQQ 665.5 (-0.3% after Thu +4.5% chip-export rally to 667.39); VIX 19.3. MU reported last night. Triple witching + Nasdaq-100 rebalance at today's close. No spread open; new v2 entry Jan-22 (35 DTE)."
+    },
+    {
+      "date": "2026-12-21",
+      "time": "2026-12-21T15:10:26Z",
+      "spot": 673.48,
+      "vix": 17.78,
+      "rv20": 43.15,
+      "ivRv": 0.62,
+      "equity": 1109.42,
+      "benchmark": 1058.51,
+      "open": 1,
+      "riskUsed": 429.26,
+      "actions": [
+        "WATCH: QQQ 2027-01-22 625/620P QQQ 7.76% above short strike (0.91 expected moves); no stop by rule, holding",
+        "NO NEW TRADE: one spread at a time: a position is already open"
+      ],
+      "note": "QQQ 673.48 (-0.5% from Fri close 677.90; QQQ ex-dividend today). VIX 17.8, lowest in weeks. Nasdaq-100 changes effective today. GDP/PCE Wed Dec 23. Holding by rule."
     }
   ]
 }

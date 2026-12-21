@@ -3,14 +3,14 @@
 Strategy: QQQ put credit spreads, short ~0.2 delta, 35-52 DTE, entered at the 10:07 ET run, max loss <= 45% of equity per trade,
 <= 45% total. Rules v2: hold to expiration, no stop; on expiration morning let it expire if QQQ is 2%+ above the short strike, else close. Fills use Robinhood "high fill rate" prices + fees.
 
-**As of 2026-12-18:** equity **$1089.42** (8.94%) vs buy-and-hold QQQ **$1046.01** (4.60%).
+**As of 2026-12-21:** equity **$1109.42** (10.94%) vs buy-and-hold QQQ **$1058.51** (5.85%).
 Closed trades: 1 (1 winners), realized P&L $89.48. Open: 1, risk in use $429.
 
 ## Open positions
 
 | Spread | Opened | DTE | Credit | Max loss | Breakeven | P&L now | Delta $/pt | Theta $/day | Vega $/vol | Cushion | Status |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| QQQ 2027-01-22 625/620P | 2026-12-18 | 35 | $71 | $429 | 624.29 | $-0.06 | 2.09 | 0.82 | -3.77 | 6.48% / 0.72 EM | WATCH |
+| QQQ 2027-01-22 625/620P | 2026-12-18 | 32 | $71 | $429 | 624.29 | $20.34 | 1.66 | 0.86 | -3.56 | 7.76% / 0.91 EM | WATCH |
 
 Delta: $ gained per $1 QQQ rise. Theta: $ earned per day from time decay. Vega: $ change per 1-point rise in implied vol. Cushion: % and expected moves (EM = 1 std-dev to expiry) above the short strike.
 
@@ -18,6 +18,7 @@ Delta: $ gained per $1 QQQ rise. Theta: $ earned per day from time decay. Vega: 
 
 | Week of | Days | Equity (end) | Change | Change % | Buy & hold % | Opened | Closed | Realized P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-21 | 1 | $1109.42 | $20 | 1.84% | 1.2% | 0 | 0 | $0 |
 | 2026-12-14 | 5 | $1089.42 | $69.48 | 6.81% | 4.8% | 1 | 1 | $89.48 |
 | 2026-12-07 | 5 | $1019.94 | $-28 | -2.67% | -3.05% | 0 | 0 | $0 |
 | 2026-11-30 | 5 | $1047.94 | $51 | 5.12% | 2.57% | 0 | 0 | $0 |
@@ -31,7 +32,7 @@ Delta: $ gained per $1 QQQ rise. Theta: $ earned per day from time decay. Vega: 
 | Win rate | 100% (backtest: ~91-97%) |
 | Avg win / avg loss | $89.48 / $0.00 |
 | Max drawdown: journal / buy & hold | 6.1% / 5.1% |
-| Days logged | 18 |
+| Days logged | 19 |
 | Backtest model vs real credit at entry | 1.01x (1.00 = exact; below 1 = backtest was conservative) |
 
 ## Closed trades
@@ -44,6 +45,7 @@ Delta: $ gained per $1 QQQ rise. Theta: $ earned per day from time decay. Vega: 
 
 | Date | QQQ | VIX | IV/RV | Equity | Buy & hold | Actions | Note |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 673.48 | 17.78 | 0.62 | $1109.42 | $1058.51 | WATCH: QQQ 2027-01-22 625/620P QQQ 7.76% above short strike (0.91 expected moves); no stop by rule, holding; NO NEW TRADE: one spread at a time: a position is already open | QQQ 673.48 (-0.5% from Fri close 677.90; QQQ ex-dividend today). VIX 17.8, lowest in weeks. Nasdaq-100 changes effective today. GDP/PCE Wed Dec 23. Holding by rule. |
 | 2026-12-18 | 665.525 | 19.31 | 0.63 | $1089.42 | $1046.01 | OPEN QQQ 2027-01-22 625/620P: sell 625P @6.628, buy 620P @5.92, credit $71, max loss $429, breakeven 624.29 | QQQ 665.5 (-0.3% after Thu +4.5% chip-export rally to 667.39); VIX 19.3. MU reported last night. Triple witching + Nasdaq-100 rebalance at today's close. No spread open; new v2 entry Jan-22 (35 DTE). |
 | 2026-12-17 | 659.06 | 21.24 | 0.92 | $1089.48 | $1035.85 | CLOSE QQQ 2026-12-24 600/595P (discretionary: 89% of max profit captured with 7 days left; ~$11 left vs ~$386 risk through MU earnings, Dec 18 triple witching/Nasdaq-100 rebalance and Jan-hike repricing) pay 0.11 -> P&L $89.48; NO NEW TRADE: no candidate quotes | QQQ +3.1% to 659.06 (closed 638.94 Wed); VIX 21.2. Spread ~89% of credit captured with 7 days left: remaining ~$11 upside vs ~$386 risk through MU tonight, Fri triple witching + Nasdaq-100 rebalance and ~80% Jan-hike odds. DISCRETIONARY CLOSE per owner grant (bar: >=~80% captured with real event risk left). Scored vs holding in the monthly review. |
 | 2026-12-16 | 635.99 | 24.58 | 0.91 | $1046.94 | $999.59 | NO NEW TRADE: one spread at a time: a position is already open | QQQ closed Tue 626.53 (lowest close since entry week; still above ~620 review level), +1.5% to 635.99 now; VIX 24.6. Spread ~46% captured, 8 days left, 6.0% above 600. Holding by rule. Retail sales today, MU Thu, opex+rebalance Fri. |
