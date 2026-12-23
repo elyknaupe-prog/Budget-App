@@ -1,13 +1,13 @@
 # Desk paper stock portfolio ($1,000 start, no real orders)
 
-**As of 2026-12-22:** equity **$995.73** (-0.43%) vs SPY **$995.34** (-0.47%). Cash $100.00. Realized P&L $0.00.
+**As of 2026-12-23:** equity **$997.07** (-0.29%) vs SPY **$996.82** (-0.32%). Cash $100.00. Realized P&L $0.00.
 Max drawdown: desk 5.8% / SPY 6.4%.
 
 ## Holdings
 
 | Symbol | Shares | Avg cost | Last | Value | P&L | Weight | Confidence | Thesis | Exit plan |
 |---|---|---|---|---|---|---|---|---|---|
-| SPY | 1.2306 | $731.37 | $727.90 | $895.73 | $-4.27 | 90.0% | high | Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys. | No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer. |
+| SPY | 1.2306 | $731.37 | $728.99 | $897.07 | $-2.93 | 90.0% | high | Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys. | No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer. |
 
 ## Trades
 
@@ -19,6 +19,7 @@ Max drawdown: desk 5.8% / SPY 6.4%.
 
 | Date | Equity | SPY | Positions | Note |
 |---|---|---|---|---|
+| 2026-12-23 | $997.07 | $996.82 | 1 | No trades. Core PCE 3.4% y/y (hot vs 3.3%); VST $150.45 / GOOGL $288.18 above buy bands. |
 | 2026-12-22 | $995.73 | $995.34 | 1 | No trades. VST $147.47 / GOOGL $289.25 above buy bands; House passed chip export bill 331-0. |
 | 2026-12-21 | $999.7 | $999.75 | 1 | No trades. New conditional plans: VST buy at $136-141 (10%), GOOGL buy at $275-282 (10%); both popped today, no chasing. |
 | 2026-12-18 | $988.38 | $987.17 | 1 | No trades. MU beat but -10.6%; fundamentals verdict WATCH (entry: weekly close > $860). SPY ex-dividend today (~$2.34/sh); ledger does not credit dividends (book and benchmark both omit; ~$3 gap). |

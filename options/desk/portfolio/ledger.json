@@ -10,7 +10,7 @@
       "thesis": "Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys.",
       "exitPlan": "No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer.",
       "confidence": "high",
-      "lastPrice": 727.899
+      "lastPrice": 728.988
     }
   },
   "trades": [
@@ -181,6 +181,15 @@
       "benchmark": 995.34,
       "positions": 1,
       "note": "No trades. VST $147.47 / GOOGL $289.25 above buy bands; House passed chip export bill 331-0."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "2026-12-23T15:37:33Z",
+      "equity": 997.07,
+      "cash": 100,
+      "benchmark": 996.82,
+      "positions": 1,
+      "note": "No trades. Core PCE 3.4% y/y (hot vs 3.3%); VST $150.45 / GOOGL $288.18 above buy bands."
     }
   ],
   "benchmark": {
