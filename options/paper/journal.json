@@ -52,22 +52,22 @@
         "ratio": 1.03
       },
       "lastMark": {
-        "date": "2026-12-22",
-        "debit": 0.64,
-        "pnl": 6.64,
+        "date": "2026-12-23",
+        "debit": 0.47,
+        "pnl": 24.34,
         "greeks": {
-          "delta": 2.04,
-          "gamma": -0.0477,
-          "theta": 0.87,
-          "vega": -3.72
+          "delta": 1.68,
+          "gamma": -0.0495,
+          "theta": 0.92,
+          "vega": -3.59
         },
         "cushion": {
-          "pct": 6.54,
-          "sd": 0.79,
-          "expectedMove": 51.54,
+          "pct": 7.64,
+          "sd": 0.95,
+          "expectedMove": 50.22,
           "status": "WATCH"
         },
-        "dte": 31
+        "dte": 30
       }
     }
   ],
@@ -449,6 +449,23 @@
         "NO NEW TRADE: one spread at a time: a position is already open"
       ],
       "note": "QQQ 665.85 (-1.8% from Mon close 677.99); VIX 18.0. GDP/PCE tomorrow. Holding by rule (no stop)."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "2026-12-23T15:10:26Z",
+      "spot": 672.73,
+      "vix": 16.82,
+      "rv20": 29.62,
+      "ivRv": 0.88,
+      "equity": 1113.42,
+      "benchmark": 1057.34,
+      "open": 1,
+      "riskUsed": 429.26,
+      "actions": [
+        "WATCH: QQQ 2027-01-22 625/620P QQQ 7.64% above short strike (0.95 expected moves); no stop by rule, holding",
+        "NO NEW TRADE: one spread at a time: a position is already open"
+      ],
+      "note": "QQQ 672.73 (+0.5% from Tue close 669.19) after PCE/GDP release; VIX 16.8. Holding by rule."
     }
   ]
 }
