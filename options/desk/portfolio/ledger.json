@@ -10,7 +10,7 @@
       "thesis": "Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys.",
       "exitPlan": "No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer.",
       "confidence": "high",
-      "lastPrice": 728.988
+      "lastPrice": 739.83
     }
   },
   "trades": [
@@ -190,6 +190,15 @@
       "benchmark": 996.82,
       "positions": 1,
       "note": "No trades. Core PCE 3.4% y/y (hot vs 3.3%); VST $150.45 / GOOGL $288.18 above buy bands."
+    },
+    {
+      "date": "2026-12-24",
+      "time": "2026-12-24T15:37:34Z",
+      "equity": 1010.41,
+      "cash": 100,
+      "benchmark": 1011.65,
+      "positions": 1,
+      "note": "No trades. US-China truce extended to Jul 10, 2027. VST $149.16 / GOOGL $292.05 above buy bands."
     }
   ],
   "benchmark": {
