@@ -52,22 +52,22 @@
         "ratio": 1.03
       },
       "lastMark": {
-        "date": "2026-12-23",
-        "debit": 0.47,
-        "pnl": 24.34,
+        "date": "2026-12-24",
+        "debit": 0.25,
+        "pnl": 45.94,
         "greeks": {
-          "delta": 1.68,
-          "gamma": -0.0495,
-          "theta": 0.92,
-          "vega": -3.59
+          "delta": 1.11,
+          "gamma": -0.04,
+          "theta": 0.76,
+          "vega": -2.93
         },
         "cushion": {
-          "pct": 7.64,
-          "sd": 0.95,
-          "expectedMove": 50.22,
-          "status": "WATCH"
+          "pct": 9.23,
+          "sd": 1.2,
+          "expectedMove": 47.93,
+          "status": "OK"
         },
-        "dte": 30
+        "dte": 29
       }
     }
   ],
@@ -466,6 +466,22 @@
         "NO NEW TRADE: one spread at a time: a position is already open"
       ],
       "note": "QQQ 672.73 (+0.5% from Tue close 669.19) after PCE/GDP release; VIX 16.8. Holding by rule."
+    },
+    {
+      "date": "2026-12-24",
+      "time": "2026-12-24T15:10:29Z",
+      "spot": 682.66,
+      "vix": 15.24,
+      "rv20": 29.07,
+      "ivRv": 0.86,
+      "equity": 1135.42,
+      "benchmark": 1072.94,
+      "open": 1,
+      "riskUsed": 429.26,
+      "actions": [
+        "NO NEW TRADE: one spread at a time: a position is already open"
+      ],
+      "note": "QQQ 682.66 (+0.8%), VIX 15.2. Christmas Eve, 1pm close. ~65% of credit captured (below ~80% discretionary bar): holding. Review note: the Dec-24 600/595P closed Dec 17 for $0.114 would have expired worthless today (QQQ 682.66 >> 600), so holding would have earned ~$11 more."
     }
   ]
 }
