@@ -52,22 +52,22 @@
         "ratio": 1.03
       },
       "lastMark": {
-        "date": "2026-12-28",
-        "debit": 0.32,
-        "pnl": 39.04,
+        "date": "2026-12-29",
+        "debit": 0.25,
+        "pnl": 45.94,
         "greeks": {
-          "delta": 1.4,
-          "gamma": -0.0527,
-          "theta": 1.03,
-          "vega": -3.2
+          "delta": 1.2,
+          "gamma": -0.0509,
+          "theta": 0.92,
+          "vega": -2.89
         },
         "cushion": {
-          "pct": 8.13,
-          "sd": 1.13,
-          "expectedMove": 45.11,
+          "pct": 8.43,
+          "sd": 1.22,
+          "expectedMove": 43.36,
           "status": "OK"
         },
-        "dte": 25
+        "dte": 24
       }
     }
   ],
@@ -498,6 +498,22 @@
         "NO NEW TRADE: one spread at a time: a position is already open"
       ],
       "note": "QQQ 675.83 (-0.7% from Thu close 680.84) after Christmas; VIX 16.4. ~57% captured, below discretionary bar: holding."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "2026-12-29T15:10:34Z",
+      "spot": 677.7,
+      "vix": 15.6,
+      "rv20": 27.49,
+      "ivRv": 0.91,
+      "equity": 1135.42,
+      "benchmark": 1065.15,
+      "open": 1,
+      "riskUsed": 429.26,
+      "actions": [
+        "NO NEW TRADE: one spread at a time: a position is already open"
+      ],
+      "note": "QQQ 677.70 (-0.1% from Mon close 678.67); VIX 15.6. ~65% captured, below discretionary bar: holding."
     }
   ]
 }
