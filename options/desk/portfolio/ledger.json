@@ -10,7 +10,7 @@
       "thesis": "Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys.",
       "exitPlan": "No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer.",
       "confidence": "high",
-      "lastPrice": 737.02
+      "lastPrice": 737.33
     }
   },
   "trades": [
@@ -208,6 +208,15 @@
       "benchmark": 1007.81,
       "positions": 1,
       "note": "No trades. Chip bill to become law without signature (~Jan 1). VST $147.05 / GOOGL $288.02 above buy bands."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "2026-12-29T15:37:46Z",
+      "equity": 1007.33,
+      "cash": 100,
+      "benchmark": 1008.23,
+      "positions": 1,
+      "note": "No trades. GOOGL 8-K (Item 1.05, Gemini code theft): plan kept, half size if band fills while weights status unknown."
     }
   ],
   "benchmark": {

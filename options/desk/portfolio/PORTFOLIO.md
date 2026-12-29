@@ -1,13 +1,13 @@
 # Desk paper stock portfolio ($1,000 start, no real orders)
 
-**As of 2026-12-28:** equity **$1006.95** (0.70%) vs SPY **$1007.81** (0.78%). Cash $100.00. Realized P&L $0.00.
+**As of 2026-12-29:** equity **$1007.33** (0.73%) vs SPY **$1008.23** (0.82%). Cash $100.00. Realized P&L $0.00.
 Max drawdown: desk 5.8% / SPY 6.4%.
 
 ## Holdings
 
 | Symbol | Shares | Avg cost | Last | Value | P&L | Weight | Confidence | Thesis | Exit plan |
 |---|---|---|---|---|---|---|---|---|---|
-| SPY | 1.2306 | $731.37 | $737.02 | $906.95 | $6.95 | 90.1% | high | Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys. | No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer. |
+| SPY | 1.2306 | $731.37 | $737.33 | $907.33 | $7.33 | 90.1% | high | Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys. | No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer. |
 
 ## Trades
 
@@ -19,6 +19,7 @@ Max drawdown: desk 5.8% / SPY 6.4%.
 
 | Date | Equity | SPY | Positions | Note |
 |---|---|---|---|---|
+| 2026-12-29 | $1007.33 | $1008.23 | 1 | No trades. GOOGL 8-K (Item 1.05, Gemini code theft): plan kept, half size if band fills while weights status unknown. |
 | 2026-12-28 | $1006.95 | $1007.81 | 1 | No trades. Chip bill to become law without signature (~Jan 1). VST $147.05 / GOOGL $288.02 above buy bands. |
 | 2026-12-24 | $1010.41 | $1011.65 | 1 | No trades. US-China truce extended to Jul 10, 2027. VST $149.16 / GOOGL $292.05 above buy bands. |
 | 2026-12-23 | $997.07 | $996.82 | 1 | No trades. Core PCE 3.4% y/y (hot vs 3.3%); VST $150.45 / GOOGL $288.18 above buy bands. |
