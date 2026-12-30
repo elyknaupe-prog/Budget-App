@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-30",
+  "time": "2026-12-30T15:41:07Z",
+  "quotes": {
+    "SPY": { "bid": 733.77, "ask": 733.79, "last": 733.72 },
+    "GOOGL": { "bid": 281.77, "ask": 281.79, "last": 281.78 }
+  },
+  "orders": [
+    { "symbol": "SPY", "side": "sell", "shares": 0.068141, "reason": "Fund GOOGL half-size entry; keep $100 cash reserved for the VST plan", "source": "stock-trader", "approvedBy": "cfo" },
+    { "symbol": "GOOGL", "side": "buy", "dollars": 50, "confidence": "medium-low", "source": "stock-trader", "approvedBy": "cfo",
+      "thesis": "Conditional plan triggered: GOOGL in the $275-282 band (Dec 21 fundamentals). Revenue +24.7%, Cloud +103% at a 36% margin; core P/E ~23-27x. Half size (5%) because the Dec 29 Item 1.05 8-K (Gemini 4 code theft) has not said whether model weights were taken.",
+      "exitPlan": "Sell on a close < $259. Re-check at Feb 3 earnings: add to 10% if Cloud > +80% and capex keeps 2027 FCF >= 0; no add if weights confirmed taken before then; sell if FCF guide turns deeply negative." }
+  ],
+  "note": "CFO approved stock-trader proposal (proposals/2026-12-30.md): first single-name position."
+}

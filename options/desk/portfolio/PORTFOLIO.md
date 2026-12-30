@@ -1,24 +1,28 @@
 # Desk paper stock portfolio ($1,000 start, no real orders)
 
-**As of 2026-12-29:** equity **$1007.33** (0.73%) vs SPY **$1008.23** (0.82%). Cash $100.00. Realized P&L $0.00.
+**As of 2026-12-30:** equity **$1002.89** (0.29%) vs SPY **$1003.30** (0.33%). Cash $100.00. Realized P&L $0.16.
 Max drawdown: desk 5.8% / SPY 6.4%.
 
 ## Holdings
 
 | Symbol | Shares | Avg cost | Last | Value | P&L | Weight | Confidence | Thesis | Exit plan |
 |---|---|---|---|---|---|---|---|---|---|
-| SPY | 1.2306 | $731.37 | $737.33 | $907.33 | $7.33 | 90.1% | high | Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys. | No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer. |
+| SPY | 1.1624 | $731.37 | $733.72 | $852.90 | $2.73 | 85.0% | high | Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys. | No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer. |
+| GOOGL | 0.1774 | $281.79 | $281.78 | $50.00 | $-0.00 | 5.0% | medium-low | Conditional plan triggered: GOOGL in the $275-282 band (Dec 21 fundamentals). Revenue +24.7%, Cloud +103% at a 36% margin; core P/E ~23-27x. Half size (5%) because the Dec 29 Item 1.05 8-K (Gemini 4 code theft) has not said whether model weights were taken. | Sell on a close < $259. Re-check at Feb 3 earnings: add to 10% if Cloud > +80% and capex keeps 2027 FCF >= 0; no add if weights confirmed taken before then; sell if FCF guide turns deeply negative. |
 
 ## Trades
 
 | Date | Side | Symbol | Shares | Price | $ | Realized | Why |
 |---|---|---|---|---|---|---|---|
+| 2026-12-30 | buy | GOOGL | 0.177437 | $281.79 | $50 |  | Conditional plan triggered: GOOGL in the $275-282 band (Dec 21 fundamentals). Revenue +24.7%, Cloud +103% at a 36% margin; core P/E ~23-27x. Half size (5%) because the Dec 29 Item 1.05 8-K (Gemini 4 code theft) has not said whether model weights were taken. |
+| 2026-12-30 | sell | SPY | 0.068141 | $733.77 | $50 | $0.16 | Fund GOOGL half-size entry; keep $100 cash reserved for the VST plan |
 | 2026-11-30 | buy | SPY | 1.230567 | $731.37 | $900 |  | Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys. |
 
 ## Daily
 
 | Date | Equity | SPY | Positions | Note |
 |---|---|---|---|---|
+| 2026-12-30 | $1002.89 | $1003.3 | 2 | CFO approved stock-trader proposal (proposals/2026-12-30.md): first single-name position. |
 | 2026-12-29 | $1007.33 | $1008.23 | 1 | No trades. GOOGL 8-K (Item 1.05, Gemini code theft): plan kept, half size if band fills while weights status unknown. |
 | 2026-12-28 | $1006.95 | $1007.81 | 1 | No trades. Chip bill to become law without signature (~Jan 1). VST $147.05 / GOOGL $288.02 above buy bands. |
 | 2026-12-24 | $1010.41 | $1011.65 | 1 | No trades. US-China truce extended to Jul 10, 2027. VST $149.16 / GOOGL $292.05 above buy bands. |

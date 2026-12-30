@@ -1,16 +1,25 @@
 {
   "startDate": "2026-11-30",
   "startCash": 1000,
-  "cash": 100,
+  "cash": 99.999822,
   "positions": {
     "SPY": {
-      "shares": 1.230567,
+      "shares": 1.162426,
       "avgCost": 731.37,
       "openedAt": "2026-11-30",
       "thesis": "Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys.",
       "exitPlan": "No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer.",
       "confidence": "high",
-      "lastPrice": 737.33
+      "lastPrice": 733.72
+    },
+    "GOOGL": {
+      "shares": 0.177437,
+      "avgCost": 281.79,
+      "openedAt": "2026-12-30",
+      "thesis": "Conditional plan triggered: GOOGL in the $275-282 band (Dec 21 fundamentals). Revenue +24.7%, Cloud +103% at a 36% margin; core P/E ~23-27x. Half size (5%) because the Dec 29 Item 1.05 8-K (Gemini 4 code theft) has not said whether model weights were taken.",
+      "exitPlan": "Sell on a close < $259. Re-check at Feb 3 earnings: add to 10% if Cloud > +80% and capex keeps 2027 FCF >= 0; no add if weights confirmed taken before then; sell if FCF guide turns deeply negative.",
+      "confidence": "medium-low",
+      "lastPrice": 281.78
     }
   },
   "trades": [
@@ -24,6 +33,31 @@
       "thesis": "Default holding: no BUY-candidate single names yet (NVDA/AMZN/CRM all HOLD with dated tests); keeps book matched to the benchmark and funds conditional buys.",
       "exitPlan": "No price stop on the benchmark; trim only to fund upgraded single names (CRM after Dec 2, NVDA after its 10-Q ~Dec 4) or to restore the 10% cash buffer.",
       "confidence": "high",
+      "source": "stock-trader",
+      "approvedBy": "cfo"
+    },
+    {
+      "date": "2026-12-30",
+      "symbol": "SPY",
+      "side": "sell",
+      "shares": 0.068141,
+      "price": 733.77,
+      "dollars": 50,
+      "realized": 0.16,
+      "reason": "Fund GOOGL half-size entry; keep $100 cash reserved for the VST plan",
+      "source": "stock-trader",
+      "approvedBy": "cfo"
+    },
+    {
+      "date": "2026-12-30",
+      "symbol": "GOOGL",
+      "side": "buy",
+      "shares": 0.177437,
+      "price": 281.79,
+      "dollars": 50,
+      "thesis": "Conditional plan triggered: GOOGL in the $275-282 band (Dec 21 fundamentals). Revenue +24.7%, Cloud +103% at a 36% margin; core P/E ~23-27x. Half size (5%) because the Dec 29 Item 1.05 8-K (Gemini 4 code theft) has not said whether model weights were taken.",
+      "exitPlan": "Sell on a close < $259. Re-check at Feb 3 earnings: add to 10% if Cloud > +80% and capex keeps 2027 FCF >= 0; no add if weights confirmed taken before then; sell if FCF guide turns deeply negative.",
+      "confidence": "medium-low",
       "source": "stock-trader",
       "approvedBy": "cfo"
     }
@@ -217,6 +251,15 @@
       "benchmark": 1008.23,
       "positions": 1,
       "note": "No trades. GOOGL 8-K (Item 1.05, Gemini code theft): plan kept, half size if band fills while weights status unknown."
+    },
+    {
+      "date": "2026-12-30",
+      "time": "2026-12-30T15:41:07Z",
+      "equity": 1002.89,
+      "cash": 100,
+      "benchmark": 1003.3,
+      "positions": 2,
+      "note": "CFO approved stock-trader proposal (proposals/2026-12-30.md): first single-name position."
     }
   ],
   "benchmark": {
