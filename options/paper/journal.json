@@ -52,22 +52,22 @@
         "ratio": 1.03
       },
       "lastMark": {
-        "date": "2026-12-29",
-        "debit": 0.25,
-        "pnl": 45.94,
+        "date": "2026-12-30",
+        "debit": 0.26,
+        "pnl": 44.84,
         "greeks": {
-          "delta": 1.2,
-          "gamma": -0.0509,
-          "theta": 0.92,
-          "vega": -2.89
+          "delta": 1.27,
+          "gamma": -0.0522,
+          "theta": 1.07,
+          "vega": -3.01
         },
         "cushion": {
-          "pct": 8.43,
-          "sd": 1.22,
-          "expectedMove": 43.36,
+          "pct": 8.26,
+          "sd": 1.23,
+          "expectedMove": 42.03,
           "status": "OK"
         },
-        "dte": 24
+        "dte": 23
       }
     }
   ],
@@ -514,6 +514,22 @@
         "NO NEW TRADE: one spread at a time: a position is already open"
       ],
       "note": "QQQ 677.70 (-0.1% from Mon close 678.67); VIX 15.6. ~65% captured, below discretionary bar: holding."
+    },
+    {
+      "date": "2026-12-30",
+      "time": "2026-12-30T15:10:35Z",
+      "spot": 676.61,
+      "vix": 15.43,
+      "rv20": 27.29,
+      "ivRv": 0.91,
+      "equity": 1134.42,
+      "benchmark": 1063.43,
+      "open": 1,
+      "riskUsed": 429.26,
+      "actions": [
+        "NO NEW TRADE: one spread at a time: a position is already open"
+      ],
+      "note": "QQQ 676.61 (+0.3% from Tue close 674.72); VIX 15.4. FOMC minutes 2pm. ~64% captured, below discretionary bar: holding."
     }
   ]
 }
