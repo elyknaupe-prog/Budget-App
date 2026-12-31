@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-31",
+  "time": "2026-12-31T15:41:33Z",
+  "quotes": {
+    "SPY": { "bid": 723.10, "ask": 723.12, "last": 723.129 },
+    "VST": { "bid": 140.55, "ask": 140.83, "last": 140.778 },
+    "GOOGL": { "bid": 279.37, "ask": 279.40, "last": 279.40 }
+  },
+  "orders": [
+    { "symbol": "SPY", "side": "sell", "shares": 0.069147, "reason": "Fund VST 5% entry; keep the $100 (10%) cash buffer", "source": "stock-trader", "approvedBy": "cfo" },
+    { "symbol": "VST", "side": "buy", "dollars": 50, "confidence": "medium", "source": "stock-trader", "approvedBy": "cfo",
+      "thesis": "Conditional plan triggered: VST in the $136-141 band (Dec 21 fundamentals). ~10.7x 2027 FCF/share guide (~$14) and ~8.5x EV/EBITDA vs SPY ~21.7x; FCF tripled; contracted nuclear PPAs (Meta, Amazon). 5% size because GOOGL triggered the same week (5%/5% split rule).",
+      "exitPlan": "Sell on a close < $124, a 2027 EBITDA guide below $7.7B at the ~Feb 25 print, failure of the Amazon/X-energy JDA, or net debt > 3x EBITDA. Add to 10% if the Beaver Valley contract is confirmed with VST <= $145, or if Feb 25 reaffirms an $8.1B+ EBITDA midpoint." }
+  ],
+  "note": "CFO approved stock-trader proposal (proposals/2026-12-31.md)."
+}
