@@ -52,22 +52,22 @@
         "ratio": 1.03
       },
       "lastMark": {
-        "date": "2026-12-30",
-        "debit": 0.26,
-        "pnl": 44.84,
+        "date": "2026-12-31",
+        "debit": 0.47,
+        "pnl": 24.04,
         "greeks": {
-          "delta": 1.27,
-          "gamma": -0.0522,
-          "theta": 1.07,
-          "vega": -3.01
+          "delta": 1.97,
+          "gamma": -0.0629,
+          "theta": 1.33,
+          "vega": -3.61
         },
         "cushion": {
-          "pct": 8.26,
-          "sd": 1.23,
-          "expectedMove": 42.03,
-          "status": "OK"
+          "pct": 6.58,
+          "sd": 0.97,
+          "expectedMove": 42.24,
+          "status": "WATCH"
         },
-        "dte": 23
+        "dte": 22
       }
     }
   ],
@@ -530,6 +530,23 @@
         "NO NEW TRADE: one spread at a time: a position is already open"
       ],
       "note": "QQQ 676.61 (+0.3% from Tue close 674.72); VIX 15.4. FOMC minutes 2pm. ~64% captured, below discretionary bar: holding."
+    },
+    {
+      "date": "2026-12-31",
+      "time": "2026-12-31T15:10:30Z",
+      "spot": 666.14,
+      "vix": 17.45,
+      "rv20": 26.68,
+      "ivRv": 0.97,
+      "equity": 1113.42,
+      "benchmark": 1046.98,
+      "open": 1,
+      "riskUsed": 429.26,
+      "actions": [
+        "WATCH: QQQ 2027-01-22 625/620P QQQ 6.58% above short strike (0.97 expected moves); no stop by rule, holding",
+        "NO NEW TRADE: one spread at a time: a position is already open"
+      ],
+      "note": "QQQ 666.14 (-0.5% from Wed close 669.63, after FOMC minutes); VIX 17.5. New Year's Eve; Jan 1 closed. Holding by rule."
     }
   ]
 }
